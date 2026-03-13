@@ -1,0 +1,59 @@
+<!--
+  ============================================================
+  COMPONENT: btn-primary.html
+  PURPOSE:   Primary CTA button — filled, brand purple
+  USAGE:     Copy the <a> or <button> tag. Swap href / text.
+  AGENT REF: Use this for all primary calls-to-action.
+             Never create a one-off primary button style.
+  ============================================================
+-->
+
+<!-- PRIMARY BUTTON -->
+<a href="#" class="gl-btn-primary">
+  Get Early Access
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" style="margin-left:8px;transition:transform 250ms cubic-bezier(0.4,0,0.2,1)">
+    <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+</a>
+
+<style>
+.gl-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 28px;
+  background: linear-gradient(135deg, #532E6F 0%, #7B4FA6 100%);
+  color: #F5F3FF;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  border-radius: 8px;
+  border: 1px solid rgba(155,111,204,0.4);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 250ms cubic-bezier(0.4,0,0.2,1);
+  box-shadow: 0 0 0 0 rgba(83,46,111,0);
+}
+.gl-btn-primary::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.12) 0%, transparent 60%);
+  opacity: 0;
+  transition: opacity 250ms;
+}
+.gl-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(83,46,111,0.5), 0 0 0 1px rgba(155,111,204,0.5);
+}
+.gl-btn-primary:hover::before { opacity: 1; }
+.gl-btn-primary:hover svg { transform: translateX(4px); }
+.gl-btn-primary:active { transform: translateY(0); }
+
+/* SIZE VARIANTS */
+.gl-btn-primary.sm { padding: 10px 20px; font-size: 0.875rem; }
+.gl-btn-primary.lg { padding: 18px 36px; font-size: 1rem; }
+</style>

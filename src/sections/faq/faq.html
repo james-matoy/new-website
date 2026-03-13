@@ -1,0 +1,204 @@
+<!--
+  ============================================================
+  SECTION: faq.html
+  PURPOSE:  Accordion FAQ — single-open, animated
+  PASTE:    Copy everything into Elementor HTML widget.
+  COMPONENTS USED:
+    - components/badges/badge.html → .gl-badge
+  CUSTOMIZE:
+    - Add/remove .gl-faq-item blocks as needed
+    - Keep questions to max 10 items
+    - First item opens by default (has .open class)
+  ============================================================
+-->
+
+<section class="gl-faq" id="faq">
+  <div class="gl-faq-inner">
+
+    <!-- HEADER -->
+    <div class="gl-faq-header">
+      <span class="gl-badge">FAQ</span>
+      <h2 class="gl-section-title">
+        Questions we<br>
+        <span class="gl-text-accent">actually get asked.</span>
+      </h2>
+    </div>
+
+    <!-- ACCORDION -->
+    <div class="gl-faq-list">
+
+      <div class="gl-faq-item open">
+        <button class="gl-faq-question">
+          <span>What is Genius Labs and who is it for?</span>
+          <span class="gl-faq-icon"></span>
+        </button>
+        <div class="gl-faq-answer">
+          <div class="gl-faq-answer-inner">
+            Genius Labs is an AI-powered productivity platform for teams who build things.
+            Whether you're a startup, an agency, or an in-house product team, if your
+            work involves creating, shipping, and iterating — we built this for you.
+          </div>
+        </div>
+      </div>
+
+      <div class="gl-faq-item">
+        <button class="gl-faq-question">
+          <span>When will the product officially launch?</span>
+          <span class="gl-faq-icon"></span>
+        </button>
+        <div class="gl-faq-answer">
+          <div class="gl-faq-answer-inner">
+            We're currently in a closed early access phase. Waitlist members will be
+            onboarded in order of sign-up, starting Q3 2025. Join the waitlist to
+            secure your spot and get early-bird pricing locked in.
+          </div>
+        </div>
+      </div>
+
+      <div class="gl-faq-item">
+        <button class="gl-faq-question">
+          <span>Is my data secure?</span>
+          <span class="gl-faq-icon"></span>
+        </button>
+        <div class="gl-faq-answer">
+          <div class="gl-faq-answer-inner">
+            Yes. We are SOC 2 Type II compliant and all data is encrypted at rest
+            and in transit. We do not use your content to train AI models without
+            explicit consent. Your data is yours — we are the tool, not the product.
+          </div>
+        </div>
+      </div>
+
+      <div class="gl-faq-item">
+        <button class="gl-faq-question">
+          <span>Can I cancel my subscription at any time?</span>
+          <span class="gl-faq-icon"></span>
+        </button>
+        <div class="gl-faq-answer">
+          <div class="gl-faq-answer-inner">
+            Absolutely. Month-to-month plans cancel with no penalty. Annual plans
+            are non-refundable after 14 days, but you'll retain access for the
+            full period paid. No dark patterns, no hidden fees.
+          </div>
+        </div>
+      </div>
+
+      <div class="gl-faq-item">
+        <button class="gl-faq-question">
+          <span>Do you offer discounts for startups or non-profits?</span>
+          <span class="gl-faq-icon"></span>
+        </button>
+        <div class="gl-faq-answer">
+          <div class="gl-faq-answer-inner">
+            Yes. We have a startup program for companies under 2 years old with
+            less than $1M in funding, and a non-profit program with 50% off all
+            plans. Reach out to our team with proof of status to apply.
+          </div>
+        </div>
+      </div>
+
+      <div class="gl-faq-item">
+        <button class="gl-faq-question">
+          <span>What integrations are supported?</span>
+          <span class="gl-faq-icon"></span>
+        </button>
+        <div class="gl-faq-answer">
+          <div class="gl-faq-answer-inner">
+            At launch: Slack, Notion, GitHub, Google Workspace, and Zapier.
+            Our REST API gives you full programmatic control. Enterprise plans
+            include custom integration support.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap');
+
+.gl-faq {
+  background: #0A0A0F;
+  padding: clamp(5rem,10vw,8rem) clamp(1.5rem,5vw,4rem);
+  position: relative;
+}
+.gl-faq::before {
+  content: ''; position: absolute;
+  top: 0; left: 50%; transform: translateX(-50%);
+  width: 80%; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(155,111,204,0.3), transparent);
+}
+.gl-faq-inner {
+  max-width: 800px; margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 4rem;
+  align-items: start;
+}
+@media (max-width: 768px) {
+  .gl-faq-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+}
+
+/* HEADER */
+.gl-faq-header { display: flex; flex-direction: column; gap: 1.25rem; position: sticky; top: 100px; }
+.gl-badge { display: inline-flex; font-family: 'DM Sans', sans-serif; font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; color: #9B6FCC; background: rgba(83,46,111,0.25); border: 1px solid rgba(155,111,204,0.3); padding: 4px 12px; border-radius: 999px; width: fit-content; }
+.gl-section-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem,3.5vw,3rem); font-weight: 700; color: #F5F3FF; line-height: 1.1; letter-spacing: -0.02em; margin: 0; }
+.gl-text-accent { background: linear-gradient(135deg, #9B6FCC 0%, #F5F3FF 70%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+
+/* ACCORDION */
+.gl-faq-list { display: flex; flex-direction: column; gap: 0; }
+.gl-faq-item { border-bottom: 1px solid rgba(155,111,204,0.12); }
+.gl-faq-item:first-child { border-top: 1px solid rgba(155,111,204,0.12); }
+
+.gl-faq-question {
+  width: 100%; background: none; border: none; cursor: pointer;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 1rem; padding: 1.375rem 0;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1rem; font-weight: 500;
+  color: #B8B0CC; text-align: left;
+  transition: color 200ms;
+}
+.gl-faq-question:hover, .gl-faq-item.open .gl-faq-question { color: #F5F3FF; }
+
+/* ICON */
+.gl-faq-icon {
+  width: 24px; height: 24px; border-radius: 50%;
+  border: 1px solid rgba(155,111,204,0.3);
+  flex-shrink: 0; position: relative;
+  transition: all 300ms cubic-bezier(0.4,0,0.2,1);
+}
+.gl-faq-icon::before, .gl-faq-icon::after {
+  content: ''; position: absolute;
+  top: 50%; left: 50%;
+  background: #9B6FCC; border-radius: 2px;
+  transition: all 300ms cubic-bezier(0.4,0,0.2,1);
+}
+.gl-faq-icon::before { width: 10px; height: 1.5px; transform: translate(-50%,-50%); }
+.gl-faq-icon::after  { width: 1.5px; height: 10px; transform: translate(-50%,-50%); }
+.gl-faq-item.open .gl-faq-icon { background: rgba(83,46,111,0.3); border-color: rgba(155,111,204,0.5); }
+.gl-faq-item.open .gl-faq-icon::after { transform: translate(-50%,-50%) rotate(90deg); opacity: 0; }
+
+/* ANSWER */
+.gl-faq-answer { max-height: 0; overflow: hidden; transition: max-height 400ms cubic-bezier(0.4,0,0.2,1); }
+.gl-faq-item.open .gl-faq-answer { max-height: 300px; }
+.gl-faq-answer-inner {
+  padding-bottom: 1.375rem;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9375rem; color: #6E667A; line-height: 1.75;
+}
+</style>
+
+<script>
+(function() {
+  var items = document.querySelectorAll('.gl-faq-item');
+  items.forEach(function(item) {
+    item.querySelector('.gl-faq-question').addEventListener('click', function() {
+      var isOpen = item.classList.contains('open');
+      items.forEach(function(i) { i.classList.remove('open'); });
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+})();
+</script>

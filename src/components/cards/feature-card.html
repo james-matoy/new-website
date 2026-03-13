@@ -1,0 +1,125 @@
+<!--
+  ============================================================
+  COMPONENT: feature-card.html
+  PURPOSE:   Feature / benefit card with icon, title, body
+  USAGE:     Used inside sections/features/features.html
+             Can also appear in hero or about sections.
+  AGENT REF: This is the canonical feature card.
+             Duplicate the .gl-feature-card <div> to add cards.
+             Icons are inline SVG — swap paths as needed.
+  VARIANTS:
+    - Default: subtle border, dark bg
+    - .highlighted: glowing purple border (use for 1 key feature)
+  ============================================================
+-->
+
+<!-- SINGLE CARD — duplicate as needed -->
+<div class="gl-feature-card">
+  <div class="gl-feature-card-icon">
+    <!-- Replace SVG path for different icons -->
+    <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+      <path d="M11 2L13.5 8H20L14.5 12L16.5 18L11 14.5L5.5 18L7.5 12L2 8H8.5L11 2Z"
+            stroke="#9B6FCC" stroke-width="1.5" stroke-linejoin="round"/>
+    </svg>
+  </div>
+  <h3 class="gl-feature-card-title">Feature Title</h3>
+  <p class="gl-feature-card-body">
+    A concise description of this feature. Keep to 2–3 lines.
+    Focus on the outcome for the user, not the mechanism.
+  </p>
+</div>
+
+<!-- HIGHLIGHTED VARIANT -->
+<div class="gl-feature-card highlighted">
+  <div class="gl-feature-card-icon">
+    <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+      <rect x="2" y="2" width="18" height="18" rx="4" stroke="#9B6FCC" stroke-width="1.5"/>
+      <path d="M7 11l3 3 5-5" stroke="#9B6FCC" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>
+  </div>
+  <span class="gl-feature-card-badge">Featured</span>
+  <h3 class="gl-feature-card-title">Highlighted Feature</h3>
+  <p class="gl-feature-card-body">
+    Use this variant for the most important differentiator.
+    Only one per grid to preserve visual hierarchy.
+  </p>
+</div>
+
+<style>
+.gl-feature-card {
+  background: linear-gradient(145deg, #1C1828 0%, #13111A 100%);
+  border: 1px solid rgba(155,111,204,0.18);
+  border-radius: 16px;
+  padding: 2rem;
+  position: relative;
+  overflow: hidden;
+  transition: all 350ms cubic-bezier(0.4,0,0.2,1);
+}
+.gl-feature-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(155,111,204,0.5), transparent);
+  opacity: 0;
+  transition: opacity 350ms;
+}
+.gl-feature-card:hover {
+  border-color: rgba(155,111,204,0.4);
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px rgba(0,0,0,0.5), 0 0 32px rgba(83,46,111,0.2);
+}
+.gl-feature-card:hover::before { opacity: 1; }
+
+/* HIGHLIGHTED */
+.gl-feature-card.highlighted {
+  border-color: rgba(155,111,204,0.5);
+  background: linear-gradient(145deg, #241D35 0%, #1C1828 100%);
+  box-shadow: 0 0 0 1px rgba(155,111,204,0.2), 0 0 40px rgba(83,46,111,0.2);
+}
+
+/* ICON */
+.gl-feature-card-icon {
+  width: 48px; height: 48px;
+  background: rgba(83,46,111,0.25);
+  border: 1px solid rgba(155,111,204,0.25);
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 1.25rem;
+}
+
+/* BADGE */
+.gl-feature-card-badge {
+  display: inline-block;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #9B6FCC;
+  background: rgba(83,46,111,0.3);
+  border: 1px solid rgba(155,111,204,0.3);
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+
+/* TITLE */
+.gl-feature-card-title {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: #F5F3FF;
+  margin: 0 0 0.625rem;
+  line-height: 1.3;
+}
+
+/* BODY */
+.gl-feature-card-body {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9375rem;
+  color: #B8B0CC;
+  line-height: 1.65;
+  margin: 0;
+}
+</style>

@@ -1,0 +1,558 @@
+<!--
+  ============================================================
+  SECTION: platforms.html
+  PURPOSE:  "Intelligent Platforms" — badge + headline,
+            2-col platform cards with mock UI screenshots,
+            then 2-col tool/solution cards below
+  PASTE:    Copy everything into Elementor HTML widget.
+  COMPONENTS USED:
+    - components/badges/badge.html     → .gl-badge
+    - components/cards/feature-card.html → pattern reference
+  LAYOUT:   Stacked — header → 2-col platform cards → 2-col tool cards
+  SECTION ID: #platforms
+  NOTE:     Replace .gl-platform-mock divs with real <img> tags
+            once screenshots are ready. Swap src and remove mock styles.
+  ============================================================
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<section class="gl-platforms" id="platforms">
+
+  <div class="gl-platforms-glow gl-platforms-glow-1"></div>
+  <div class="gl-platforms-glow gl-platforms-glow-2"></div>
+
+  <div class="gl-platforms-inner">
+
+    <!-- ── HEADER ── -->
+    <div class="gl-platforms-header">
+      <span class="gl-badge">Our AI Platforms</span>
+      <h2 class="gl-platforms-headline">
+        Intelligent Platforms That<br>
+        <span class="gl-text-accent">Power Modern Businesses</span>
+      </h2>
+    </div>
+
+    <!-- ── ROW 1: PLATFORM CARDS WITH MOCK UI ── -->
+    <div class="gl-platforms-grid">
+
+      <!-- PLATFORM CARD 1 — Workflow Automation -->
+      <div class="gl-platform-card">
+
+        <!-- MOCK UI SCREENSHOT — replace with <img> when ready -->
+        <div class="gl-platform-mock">
+          <div class="gl-mock-chrome">
+            <div class="gl-mock-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="gl-mock-bar"></div>
+          </div>
+          <div class="gl-mock-body gl-mock-workflow">
+            <!-- Sidebar -->
+            <div class="gl-mock-sidebar">
+              <div class="gl-mock-sidebar-item active"></div>
+              <div class="gl-mock-sidebar-item"></div>
+              <div class="gl-mock-sidebar-item"></div>
+              <div class="gl-mock-sidebar-item"></div>
+              <div class="gl-mock-sidebar-item"></div>
+            </div>
+            <!-- Node graph -->
+            <div class="gl-mock-canvas">
+              <svg width="100%" height="100%" viewBox="0 0 260 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Connection lines -->
+                <line x1="130" y1="80" x2="60" y2="40"  stroke="#9B6FCC" stroke-width="1" opacity="0.5"/>
+                <line x1="130" y1="80" x2="200" y2="40" stroke="#9B6FCC" stroke-width="1" opacity="0.5"/>
+                <line x1="130" y1="80" x2="60" y2="120" stroke="#9B6FCC" stroke-width="1" opacity="0.5"/>
+                <line x1="130" y1="80" x2="200" y2="120"stroke="#9B6FCC" stroke-width="1" opacity="0.5"/>
+                <line x1="60"  y1="40" x2="30"  y2="20" stroke="#7B4FA6" stroke-width="1" opacity="0.4"/>
+                <line x1="60"  y1="40" x2="90"  y2="20" stroke="#7B4FA6" stroke-width="1" opacity="0.4"/>
+                <line x1="200" y1="40" x2="170" y2="20" stroke="#7B4FA6" stroke-width="1" opacity="0.4"/>
+                <line x1="200" y1="40" x2="230" y2="20" stroke="#7B4FA6" stroke-width="1" opacity="0.4"/>
+                <line x1="60"  y1="120"x2="30" y2="140" stroke="#7B4FA6" stroke-width="1" opacity="0.4"/>
+                <line x1="60"  y1="120"x2="90" y2="140" stroke="#7B4FA6" stroke-width="1" opacity="0.4"/>
+                <line x1="200" y1="120"x2="170"y2="140" stroke="#7B4FA6" stroke-width="1" opacity="0.4"/>
+                <line x1="200" y1="120"x2="230"y2="140" stroke="#7B4FA6" stroke-width="1" opacity="0.4"/>
+                <!-- Outer nodes -->
+                <circle cx="30"  cy="20"  r="6" fill="#321B45" stroke="#7B4FA6" stroke-width="1.2"/>
+                <circle cx="90"  cy="20"  r="6" fill="#321B45" stroke="#7B4FA6" stroke-width="1.2"/>
+                <circle cx="170" cy="20"  r="6" fill="#321B45" stroke="#7B4FA6" stroke-width="1.2"/>
+                <circle cx="230" cy="20"  r="6" fill="#321B45" stroke="#7B4FA6" stroke-width="1.2"/>
+                <circle cx="30"  cy="140" r="6" fill="#321B45" stroke="#7B4FA6" stroke-width="1.2"/>
+                <circle cx="90"  cy="140" r="6" fill="#321B45" stroke="#7B4FA6" stroke-width="1.2"/>
+                <circle cx="170" cy="140" r="6" fill="#321B45" stroke="#7B4FA6" stroke-width="1.2"/>
+                <circle cx="230" cy="140" r="6" fill="#321B45" stroke="#7B4FA6" stroke-width="1.2"/>
+                <!-- Mid nodes -->
+                <circle cx="60"  cy="40"  r="9" fill="#3D1F55" stroke="#9B6FCC" stroke-width="1.5"/>
+                <circle cx="200" cy="40"  r="9" fill="#3D1F55" stroke="#9B6FCC" stroke-width="1.5"/>
+                <circle cx="60"  cy="120" r="9" fill="#3D1F55" stroke="#9B6FCC" stroke-width="1.5"/>
+                <circle cx="200" cy="120" r="9" fill="#3D1F55" stroke="#9B6FCC" stroke-width="1.5"/>
+                <!-- Center node -->
+                <circle cx="130" cy="80" r="14" fill="#532E6F" stroke="#9B6FCC" stroke-width="2"/>
+                <circle cx="130" cy="80" r="8"  fill="#7B4FA6" opacity="0.8"/>
+                <circle cx="130" cy="80" r="3"  fill="#F5F3FF"/>
+                <!-- Pulse ring -->
+                <circle cx="130" cy="80" r="20" stroke="#9B6FCC" stroke-width="0.5" opacity="0.3" stroke-dasharray="4 3"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <!-- END MOCK UI -->
+
+        <div class="gl-platform-card-text">
+          <h3 class="gl-platform-card-title">Workflow Automation Platforms</h3>
+          <p class="gl-platform-card-desc">
+            AI systems that automate repetitive processes like intake, notifications,
+            document handling, and operational workflows.
+          </p>
+          <a href="#" class="gl-platform-card-link">
+            Learn more
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" style="margin-left:5px">
+              <path d="M2.5 7h9M8.5 4l3 3-3 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- PLATFORM CARD 2 — Business Intelligence -->
+      <div class="gl-platform-card">
+
+        <!-- MOCK UI SCREENSHOT — replace with <img> when ready -->
+        <div class="gl-platform-mock">
+          <div class="gl-mock-chrome">
+            <div class="gl-mock-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="gl-mock-bar"></div>
+            <div class="gl-mock-actions">
+              <div class="gl-mock-action-dot"></div>
+              <div class="gl-mock-action-dot"></div>
+              <div class="gl-mock-action-dot"></div>
+            </div>
+          </div>
+          <div class="gl-mock-body gl-mock-dashboard">
+            <!-- Stats row -->
+            <div class="gl-mock-stats-row">
+              <div class="gl-mock-stat">
+                <div class="gl-mock-stat-label"></div>
+                <div class="gl-mock-stat-val"></div>
+              </div>
+              <div class="gl-mock-stat">
+                <div class="gl-mock-stat-label"></div>
+                <div class="gl-mock-stat-val"></div>
+              </div>
+              <div class="gl-mock-stat">
+                <div class="gl-mock-stat-label"></div>
+                <div class="gl-mock-stat-val"></div>
+              </div>
+            </div>
+            <!-- Charts row -->
+            <div class="gl-mock-charts-row">
+              <!-- Bar + area chart -->
+              <div class="gl-mock-chart-main">
+                <svg width="100%" height="90" viewBox="0 0 160 90" fill="none">
+                  <!-- Area fill -->
+                  <path d="M0 70 C20 60, 40 50, 60 45 C80 40, 100 30, 120 25 C140 20, 150 22, 160 18 L160 90 L0 90Z"
+                        fill="url(#areaGrad)" opacity="0.4"/>
+                  <path d="M0 70 C20 60, 40 50, 60 45 C80 40, 100 30, 120 25 C140 20, 150 22, 160 18"
+                        stroke="#9B6FCC" stroke-width="1.5" fill="none"/>
+                  <!-- Bars -->
+                  <rect x="5"   y="55" width="10" height="35" rx="2" fill="#532E6F" opacity="0.8"/>
+                  <rect x="22"  y="45" width="10" height="45" rx="2" fill="#532E6F" opacity="0.8"/>
+                  <rect x="39"  y="50" width="10" height="40" rx="2" fill="#7B4FA6"/>
+                  <rect x="56"  y="35" width="10" height="55" rx="2" fill="#7B4FA6"/>
+                  <rect x="73"  y="40" width="10" height="50" rx="2" fill="#532E6F" opacity="0.8"/>
+                  <rect x="90"  y="28" width="10" height="62" rx="2" fill="#9B6FCC"/>
+                  <rect x="107" y="32" width="10" height="58" rx="2" fill="#7B4FA6"/>
+                  <rect x="124" y="22" width="10" height="68" rx="2" fill="#9B6FCC"/>
+                  <rect x="141" y="18" width="10" height="72" rx="2" fill="#9B6FCC"/>
+                  <defs>
+                    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#9B6FCC"/>
+                      <stop offset="100%" stop-color="#9B6FCC" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+              <!-- Donut + map -->
+              <div class="gl-mock-chart-side">
+                <svg width="50" height="50" viewBox="0 0 50 50">
+                  <circle cx="25" cy="25" r="18" fill="none" stroke="#1C1828" stroke-width="8"/>
+                  <circle cx="25" cy="25" r="18" fill="none" stroke="#9B6FCC" stroke-width="8"
+                          stroke-dasharray="70 43" stroke-dashoffset="-5"/>
+                  <circle cx="25" cy="25" r="18" fill="none" stroke="#532E6F" stroke-width="8"
+                          stroke-dasharray="30 83" stroke-dashoffset="-75"/>
+                  <circle cx="25" cy="25" r="7" fill="#13111A"/>
+                </svg>
+                <div class="gl-mock-map">
+                  <svg width="60" height="35" viewBox="0 0 60 35" opacity="0.5">
+                    <ellipse cx="30" cy="17" rx="28" ry="15" stroke="#9B6FCC" stroke-width="0.8" fill="none"/>
+                    <path d="M5 17h50M30 2v31" stroke="#9B6FCC" stroke-width="0.5" opacity="0.5"/>
+                    <circle cx="22" cy="12" r="2" fill="#9B6FCC"/>
+                    <circle cx="38" cy="15" r="1.5" fill="#7B4FA6"/>
+                    <circle cx="14" cy="18" r="1.5" fill="#7B4FA6"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- END MOCK UI -->
+
+        <div class="gl-platform-card-text">
+          <h3 class="gl-platform-card-title">Business Intelligence Systems</h3>
+          <p class="gl-platform-card-desc">
+            AI-powered dashboards that transform business data into clear operational
+            insights.
+          </p>
+          <a href="#" class="gl-platform-card-link">
+            Learn more
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" style="margin-left:5px">
+              <path d="M2.5 7h9M8.5 4l3 3-3 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+    </div><!-- /gl-platforms-grid -->
+
+    <!-- ── ROW 2: TOOL CARDS (Image 7) ── -->
+    <div class="gl-tools-grid">
+
+      <!-- TOOL CARD 1 -->
+      <div class="gl-tool-card">
+        <div class="gl-tool-card-icon">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <rect x="2" y="10" width="3" height="8" rx="1" stroke="#9B6FCC" stroke-width="1.4"/>
+            <rect x="8" y="6"  width="3" height="12" rx="1" stroke="#9B6FCC" stroke-width="1.4"/>
+            <rect x="14" y="2" width="3" height="16" rx="1" stroke="#9B6FCC" stroke-width="1.4"/>
+          </svg>
+        </div>
+        <h3 class="gl-tool-card-title">Operational AI Tools</h3>
+        <p class="gl-tool-card-desc">
+          Systems that help organizations structure data, track performance,
+          and support faster decision-making.
+        </p>
+      </div>
+
+      <!-- TOOL CARD 2 -->
+      <div class="gl-tool-card">
+        <div class="gl-tool-card-icon">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M10 2l2 5h5l-4 3 1.5 5L10 12.5 5.5 15 7 10 3 7h5z" stroke="#9B6FCC" stroke-width="1.4" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3 class="gl-tool-card-title">Vertical AI SaaS Solutions</h3>
+        <p class="gl-tool-card-desc">
+          Industry-focused AI products designed for sectors like:
+        </p>
+        <ul class="gl-tool-card-list">
+          <li>Professional services</li>
+          <li>Real estate</li>
+          <li>Small enterprise businesses</li>
+        </ul>
+      </div>
+
+    </div><!-- /gl-tools-grid -->
+
+  </div><!-- /gl-platforms-inner -->
+</section>
+
+<style>
+/* RESET */
+.gl-platforms *, .gl-platforms *::before, .gl-platforms *::after { box-sizing: border-box; }
+.gl-platforms h2, .gl-platforms h3, .gl-platforms p, .gl-platforms ul { margin: 0; padding: 0; }
+.gl-platforms ul { list-style: none; }
+
+/* ── SECTION ── */
+.gl-platforms {
+  background: #0A0A0F;
+  padding: clamp(5rem,10vw,8rem) clamp(1.5rem,5vw,4rem);
+  position: relative;
+  overflow: hidden;
+}
+.gl-platforms::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 50%; transform: translateX(-50%);
+  width: 80%; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(155,111,204,0.3), transparent);
+}
+.gl-platforms-glow {
+  position: absolute; border-radius: 50%;
+  filter: blur(90px); pointer-events: none;
+}
+.gl-platforms-glow-1 {
+  width: 600px; height: 400px;
+  background: radial-gradient(ellipse, rgba(83,46,111,0.25) 0%, transparent 70%);
+  top: -100px; left: -100px;
+}
+.gl-platforms-glow-2 {
+  width: 500px; height: 400px;
+  background: radial-gradient(ellipse, rgba(50,27,69,0.3) 0%, transparent 70%);
+  bottom: 0; right: -80px;
+}
+
+/* ── INNER ── */
+.gl-platforms-inner {
+  position: relative; z-index: 2;
+  max-width: 1200px; margin: 0 auto;
+  display: flex; flex-direction: column;
+  gap: 3rem;
+}
+
+/* ── HEADER ── */
+.gl-platforms-header {
+  display: flex; flex-direction: column; gap: 1.25rem;
+  opacity: 0; transform: translateY(20px);
+  animation: gl-pl-up 0.6s cubic-bezier(0.4,0,0.2,1) 0.1s forwards;
+}
+.gl-badge {
+  display: inline-flex; align-items: center;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.6875rem; font-weight: 600;
+  letter-spacing: 0.09em; text-transform: uppercase;
+  color: #9B6FCC;
+  background: rgba(83,46,111,0.25);
+  border: 1px solid rgba(155,111,204,0.3);
+  padding: 5px 14px; border-radius: 4px;
+  width: fit-content;
+}
+.gl-platforms-headline {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  font-weight: 700; color: #F5F3FF;
+  line-height: 1.1; letter-spacing: -0.02em;
+}
+.gl-text-accent {
+  background: linear-gradient(135deg, #9B6FCC 0%, #F5F3FF 65%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── PLATFORM GRID (Row 1) ── */
+.gl-platforms-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+@media (max-width: 820px) { .gl-platforms-grid { grid-template-columns: 1fr; } }
+
+/* PLATFORM CARD */
+.gl-platform-card {
+  background: linear-gradient(145deg, #1C1828 0%, #13111A 100%);
+  border: 1px solid rgba(155,111,204,0.18);
+  border-radius: 16px; overflow: hidden;
+  display: flex; flex-direction: column;
+  transition: all 350ms cubic-bezier(0.4,0,0.2,1);
+  opacity: 0; transform: translateY(24px);
+  animation: gl-pl-up 0.55s cubic-bezier(0.4,0,0.2,1) forwards;
+}
+.gl-platform-card:nth-child(1) { animation-delay: 0.2s; }
+.gl-platform-card:nth-child(2) { animation-delay: 0.3s; }
+.gl-platform-card:hover {
+  border-color: rgba(155,111,204,0.38);
+  transform: translateY(-5px);
+  box-shadow: 0 20px 56px rgba(0,0,0,0.55), 0 0 30px rgba(83,46,111,0.2);
+}
+
+/* ── MOCK UI SCREENSHOT ── */
+.gl-platform-mock {
+  width: 100%; aspect-ratio: 16/9;
+  background: #0D0B14;
+  border-bottom: 1px solid rgba(155,111,204,0.15);
+  display: flex; flex-direction: column;
+  overflow: hidden; position: relative;
+}
+
+/* Chrome bar */
+.gl-mock-chrome {
+  height: 28px; background: #130F1D;
+  border-bottom: 1px solid rgba(155,111,204,0.12);
+  display: flex; align-items: center;
+  padding: 0 10px; gap: 6px; flex-shrink: 0;
+}
+.gl-mock-dots { display: flex; gap: 4px; }
+.gl-mock-dots span {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: rgba(155,111,204,0.25);
+}
+.gl-mock-dots span:first-child { background: rgba(224,83,83,0.4); }
+.gl-mock-dots span:nth-child(2){ background: rgba(245,166,35,0.3); }
+.gl-mock-bar {
+  flex: 1; height: 14px; border-radius: 4px;
+  background: rgba(155,111,204,0.08);
+  margin: 0 8px;
+}
+.gl-mock-actions { display: flex; gap: 5px; }
+.gl-mock-action-dot {
+  width: 18px; height: 12px; border-radius: 3px;
+  background: rgba(155,111,204,0.1);
+}
+
+/* Mock body */
+.gl-mock-body {
+  flex: 1; display: flex; overflow: hidden;
+}
+
+/* Workflow mock */
+.gl-mock-workflow { flex-direction: row; }
+.gl-mock-sidebar {
+  width: 28px; background: #0F0C18;
+  border-right: 1px solid rgba(155,111,204,0.1);
+  padding: 10px 5px;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.gl-mock-sidebar-item {
+  height: 18px; border-radius: 3px;
+  background: rgba(155,111,204,0.12);
+}
+.gl-mock-sidebar-item.active { background: rgba(83,46,111,0.5); }
+.gl-mock-canvas {
+  flex: 1; display: flex;
+  align-items: center; justify-content: center;
+  padding: 12px;
+}
+
+/* Dashboard mock */
+.gl-mock-dashboard { flex-direction: column; padding: 10px 14px; gap: 8px; }
+.gl-mock-stats-row { display: flex; gap: 8px; }
+.gl-mock-stat {
+  flex: 1; background: rgba(28,24,40,0.8);
+  border: 1px solid rgba(155,111,204,0.12);
+  border-radius: 6px; padding: 6px 8px;
+  display: flex; flex-direction: column; gap: 3px;
+}
+.gl-mock-stat-label {
+  height: 6px; width: 55%; border-radius: 3px;
+  background: rgba(155,111,204,0.2);
+}
+.gl-mock-stat-val {
+  height: 10px; width: 70%; border-radius: 3px;
+  background: rgba(155,111,204,0.35);
+}
+.gl-mock-charts-row {
+  flex: 1; display: flex; gap: 8px; align-items: flex-end;
+}
+.gl-mock-chart-main {
+  flex: 1; background: rgba(28,24,40,0.6);
+  border: 1px solid rgba(155,111,204,0.1);
+  border-radius: 6px; padding: 6px; overflow: hidden;
+}
+.gl-mock-chart-side {
+  width: 80px; display: flex;
+  flex-direction: column; gap: 6px; align-items: center;
+}
+.gl-mock-map {
+  background: rgba(28,24,40,0.6);
+  border: 1px solid rgba(155,111,204,0.1);
+  border-radius: 6px; padding: 4px;
+}
+
+/* CARD TEXT */
+.gl-platform-card-text {
+  padding: 1.75rem 2rem;
+  display: flex; flex-direction: column; gap: 0.625rem;
+}
+.gl-platform-card-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.25rem, 2vw, 1.625rem);
+  font-weight: 600; color: #F5F3FF;
+  line-height: 1.2; letter-spacing: -0.01em;
+}
+.gl-platform-card-desc {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9375rem; color: #B8B0CC;
+  line-height: 1.7;
+}
+.gl-platform-card-link {
+  display: inline-flex; align-items: center;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.875rem; font-weight: 600;
+  color: #9B6FCC; text-decoration: none;
+  margin-top: 0.25rem;
+  transition: all 200ms;
+}
+.gl-platform-card-link:hover { color: #F5F3FF; gap: 2px; }
+.gl-platform-card-link svg { transition: transform 200ms; }
+.gl-platform-card-link:hover svg { transform: translateX(3px); }
+
+/* ── TOOL GRID (Row 2 — Image 7) ── */
+.gl-tools-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+@media (max-width: 720px) { .gl-tools-grid { grid-template-columns: 1fr; } }
+
+/* TOOL CARD */
+.gl-tool-card {
+  background: linear-gradient(145deg, #1C1828 0%, #13111A 100%);
+  border: 1px solid rgba(155,111,204,0.18);
+  border-radius: 14px; padding: 2rem;
+  display: flex; flex-direction: column; gap: 0.875rem;
+  position: relative; overflow: hidden;
+  transition: all 300ms cubic-bezier(0.4,0,0.2,1);
+  opacity: 0; transform: translateY(20px);
+  animation: gl-pl-up 0.5s cubic-bezier(0.4,0,0.2,1) forwards;
+}
+.gl-tool-card:nth-child(1) { animation-delay: 0.38s; }
+.gl-tool-card:nth-child(2) { animation-delay: 0.46s; }
+.gl-tool-card::before {
+  content: ''; position: absolute;
+  top: 0; left: 0; right: 0; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(155,111,204,0.4), transparent);
+  opacity: 0; transition: opacity 300ms;
+}
+.gl-tool-card:hover {
+  border-color: rgba(155,111,204,0.38);
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px rgba(0,0,0,0.45), 0 0 28px rgba(83,46,111,0.18);
+}
+.gl-tool-card:hover::before { opacity: 1; }
+
+.gl-tool-card-icon {
+  width: 44px; height: 44px;
+  background: rgba(83,46,111,0.25);
+  border: 1px solid rgba(155,111,204,0.25);
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  transition: all 300ms;
+}
+.gl-tool-card:hover .gl-tool-card-icon {
+  background: rgba(83,46,111,0.4);
+  border-color: rgba(155,111,204,0.45);
+}
+
+.gl-tool-card-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.1875rem, 2vw, 1.5rem);
+  font-weight: 600; color: #F5F3FF;
+  line-height: 1.2; letter-spacing: -0.01em;
+}
+.gl-tool-card-desc {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9375rem; color: #B8B0CC;
+  line-height: 1.7;
+}
+
+/* LIST */
+.gl-tool-card-list {
+  display: flex; flex-direction: column; gap: 0.5rem;
+  padding-left: 0;
+}
+.gl-tool-card-list li {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9375rem; color: #B8B0CC;
+  display: flex; align-items: center; gap: 10px;
+}
+.gl-tool-card-list li::before {
+  content: '';
+  width: 5px; height: 5px; border-radius: 50%;
+  background: #9B6FCC; flex-shrink: 0;
+  box-shadow: 0 0 6px rgba(155,111,204,0.6);
+}
+
+/* ── ANIMATION ── */
+@keyframes gl-pl-up {
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>

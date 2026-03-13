@@ -1,0 +1,318 @@
+<!--
+  ============================================================
+  SECTION: hero.html
+  PURPOSE:  Above-the-fold hero — headline, subhead, dual CTA,
+            floating ambient background
+  PASTE:    Copy everything below into Elementor HTML widget.
+  COMPONENTS USED:
+    - components/badges/badge.html      → .gl-badge.announce
+    - components/buttons/btn-primary.html → .gl-btn-primary
+    - components/buttons/btn-ghost.html   → .gl-btn-ghost
+  CUSTOMIZE:
+    - Line 30: announcement badge text
+    - Line 35: headline (2 lines max, ~6 words)
+    - Line 40: subheadline (2–3 sentences)
+    - Line 44: primary CTA text + href
+    - Line 45: secondary CTA text + href
+  ============================================================
+-->
+
+<section class="gl-hero" id="hero">
+
+  <!-- AMBIENT BACKGROUND -->
+  <div class="gl-hero-bg">
+    <div class="gl-hero-orb gl-hero-orb-1"></div>
+    <div class="gl-hero-orb gl-hero-orb-2"></div>
+    <div class="gl-hero-orb gl-hero-orb-3"></div>
+    <div class="gl-hero-grid"></div>
+  </div>
+
+  <div class="gl-hero-inner">
+
+    <!-- ANNOUNCEMENT BADGE -->
+    <a href="#waitlist" class="gl-badge announce">
+      <span class="gl-badge-dot"></span>
+      Now accepting early access applications
+      <svg width="12" height="12" viewBox="0 0 12 12" fill="none" style="margin-left:4px">
+        <path d="M2.5 6h7M6.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"/>
+      </svg>
+    </a>
+
+    <!-- HEADLINE -->
+    <h1 class="gl-hero-headline">
+      Build Smarter.<br>
+      <span class="gl-hero-headline-accent">Ship Faster.</span>
+    </h1>
+
+    <!-- SUBHEADLINE -->
+    <p class="gl-hero-subhead">
+      Genius Labs gives your team an AI-powered edge — from ideation to deployment.
+      No complexity. No bloat. Just results that move the needle.
+    </p>
+
+    <!-- CTA GROUP -->
+    <div class="gl-hero-cta">
+      <a href="#waitlist" class="gl-btn-primary lg">
+        Join the Waitlist
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" style="margin-left:8px;transition:transform 250ms">
+          <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </a>
+      <a href="#features" class="gl-btn-ghost lg">
+        See How It Works
+      </a>
+    </div>
+
+    <!-- SOCIAL PROOF BAR -->
+    <div class="gl-hero-proof">
+      <div class="gl-hero-avatars">
+        <div class="gl-hero-avatar" style="background:linear-gradient(135deg,#532E6F,#7B4FA6)">A</div>
+        <div class="gl-hero-avatar" style="background:linear-gradient(135deg,#321B45,#532E6F)">B</div>
+        <div class="gl-hero-avatar" style="background:linear-gradient(135deg,#7B4FA6,#9B6FCC)">C</div>
+        <div class="gl-hero-avatar" style="background:linear-gradient(135deg,#532E6F,#321B45)">D</div>
+      </div>
+      <span class="gl-hero-proof-text">
+        Joined by <strong>2,400+</strong> builders on the waitlist
+      </span>
+    </div>
+
+  </div>
+</section>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=DM+Sans:wght@400;500;600&display=swap');
+
+/* SECTION */
+.gl-hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: #0A0A0F;
+  overflow: hidden;
+  padding: clamp(6rem,12vw,10rem) clamp(1.5rem,5vw,4rem) clamp(4rem,8vw,6rem);
+}
+
+/* BACKGROUND */
+.gl-hero-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.gl-hero-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.5;
+}
+.gl-hero-orb-1 {
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, rgba(83,46,111,0.6) 0%, transparent 70%);
+  top: -200px; left: -100px;
+  animation: gl-float 12s ease-in-out infinite;
+}
+.gl-hero-orb-2 {
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, rgba(50,27,69,0.7) 0%, transparent 70%);
+  bottom: -100px; right: 10%;
+  animation: gl-float 9s ease-in-out infinite reverse;
+}
+.gl-hero-orb-3 {
+  width: 300px; height: 300px;
+  background: radial-gradient(circle, rgba(155,111,204,0.2) 0%, transparent 70%);
+  top: 40%; right: 20%;
+  animation: gl-float 15s ease-in-out infinite;
+}
+.gl-hero-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(155,111,204,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(155,111,204,0.04) 1px, transparent 1px);
+  background-size: 60px 60px;
+  mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 40%, transparent 100%);
+}
+@keyframes gl-float {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  50%       { transform: translateY(-30px) scale(1.05); }
+}
+
+/* INNER */
+.gl-hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+/* BADGE — from components/badges/badge.html */
+.gl-hero .gl-badge.announce {
+  text-decoration: none;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: #B8B0CC;
+  background: rgba(83,46,111,0.2);
+  border: 1px solid rgba(155,111,204,0.3);
+  padding: 8px 18px;
+  border-radius: 999px;
+  display: inline-flex; align-items: center; gap: 8px;
+  backdrop-filter: blur(8px);
+  transition: all 250ms;
+  cursor: pointer;
+}
+.gl-hero .gl-badge.announce:hover {
+  color: #F5F3FF;
+  background: rgba(83,46,111,0.35);
+  border-color: rgba(155,111,204,0.6);
+  box-shadow: 0 0 24px rgba(83,46,111,0.35);
+}
+.gl-badge-dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: #9B6FCC;
+  position: relative;
+  flex-shrink: 0;
+}
+.gl-badge-dot::before {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  background: rgba(155,111,204,0.4);
+  animation: gl-pulse 2s ease-in-out infinite;
+}
+@keyframes gl-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.8; }
+  50%       { transform: scale(1.6); opacity: 0; }
+}
+
+/* HEADLINE */
+.gl-hero-headline {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  font-weight: 700;
+  color: #F5F3FF;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+.gl-hero-headline-accent {
+  background: linear-gradient(135deg, #9B6FCC 0%, #F5F3FF 60%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* SUBHEAD */
+.gl-hero-subhead {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(1rem, 2vw, 1.1875rem);
+  color: #B8B0CC;
+  line-height: 1.7;
+  margin: 0;
+  max-width: 560px;
+}
+
+/* CTA */
+.gl-hero-cta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+/* Button styles from components */
+.gl-btn-primary {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 14px 28px;
+  background: linear-gradient(135deg, #532E6F 0%, #7B4FA6 100%);
+  color: #F5F3FF;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9375rem; font-weight: 600;
+  text-decoration: none; border-radius: 8px;
+  border: 1px solid rgba(155,111,204,0.4);
+  cursor: pointer;
+  transition: all 250ms cubic-bezier(0.4,0,0.2,1);
+}
+.gl-btn-primary.lg { padding: 17px 34px; font-size: 1rem; }
+.gl-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(83,46,111,0.5);
+}
+.gl-btn-primary:hover svg { transform: translateX(4px); }
+.gl-btn-ghost {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 14px 28px;
+  background: transparent; color: #B8B0CC;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9375rem; font-weight: 500;
+  text-decoration: none; border-radius: 8px;
+  border: 1px solid rgba(155,111,204,0.25);
+  cursor: pointer;
+  transition: all 250ms cubic-bezier(0.4,0,0.2,1);
+  backdrop-filter: blur(8px);
+}
+.gl-btn-ghost.lg { padding: 17px 34px; font-size: 1rem; }
+.gl-btn-ghost:hover {
+  color: #F5F3FF;
+  border-color: rgba(155,111,204,0.6);
+  background: rgba(83,46,111,0.2);
+  transform: translateY(-1px);
+}
+
+/* PROOF */
+.gl-hero-proof {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.gl-hero-avatars {
+  display: flex;
+}
+.gl-hero-avatar {
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  border: 2px solid #0A0A0F;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  color: #F5F3FF;
+  margin-left: -8px;
+}
+.gl-hero-avatars .gl-hero-avatar:first-child { margin-left: 0; }
+.gl-hero-proof-text {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.875rem;
+  color: #6E667A;
+}
+.gl-hero-proof-text strong { color: #B8B0CC; font-weight: 600; }
+
+/* RESPONSIVE */
+@media (max-width: 640px) {
+  .gl-hero-cta { flex-direction: column; width: 100%; }
+  .gl-btn-primary.lg, .gl-btn-ghost.lg { width: 100%; }
+}
+
+/* ENTRANCE ANIMATION */
+.gl-hero-inner > * {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: gl-fade-up 0.6s cubic-bezier(0.4,0,0.2,1) forwards;
+}
+.gl-hero-inner > *:nth-child(1) { animation-delay: 0.1s; }
+.gl-hero-inner > *:nth-child(2) { animation-delay: 0.2s; }
+.gl-hero-inner > *:nth-child(3) { animation-delay: 0.3s; }
+.gl-hero-inner > *:nth-child(4) { animation-delay: 0.4s; }
+.gl-hero-inner > *:nth-child(5) { animation-delay: 0.5s; }
+@keyframes gl-fade-up {
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
