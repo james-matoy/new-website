@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genius Labs AI</title>
+    <meta name="title" content="Genius Labs AI — Building... | High-Performance AI Solutions">
+    <meta name="description"
+        content="Experience the next evolution of product-based software. Genius Labs AI is arriving soon. Join the exclusive waitlist for the 2026 reveal.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-purple: #532E6F;
+            --bg-dark-purple: #310F5C;
+            --text-white: #F4F2EE;
+            --font-main: 'Nunito Sans', sans-serif;
+        }
+
+        body,
+        html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            background: radial-gradient(circle at center, var(--bg-purple) 0%, var(--bg-dark-purple) 100%);
+            color: var(--text-white);
+            font-family: var(--font-main);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 800px;
+            padding: 2rem;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        /* Animated Logo Container */
+        .logo-container {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-bottom: 3rem;
+            animation: breathe 3s ease-in-out infinite;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .logo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        h1 {
+            font-size: clamp(36px, 5vw, 64px);
+            font-weight: 800;
+            line-height: 1.0;
+            margin: 0 0 1rem 0;
+            letter-spacing: -1px;
+        }
+
+        .subtext {
+            font-size: 1.25rem;
+            margin: 0 0 3rem 0;
+            opacity: 0.9;
+        }
+
+        .cta-container {
+            width: 100%;
+            max-width: 350px;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        /* Floating Label Input Logic */
+        .input-wrapper {
+            position: relative;
+            width: 100%;
+        }
+
+        .ghost-input {
+            width: 100%;
+            padding: 1.2rem 1.5rem;
+            background: transparent;
+            border: 1px solid transparent;
+            border-radius: 4px;
+            color: var(--text-white);
+            font-family: var(--font-main);
+            font-size: 1rem;
+            box-sizing: border-box;
+            outline: none;
+            text-align: center;
+        }
+
+        .ghost-input::placeholder {
+            color: transparent;
+        }
+
+        .ghost-input:focus {
+            background: rgba(244, 242, 238, 0.05);
+        }
+
+        /* Removes browser auto-fill background color */
+        .ghost-input:-webkit-autofill,
+        .ghost-input:-webkit-autofill:hover,
+        .ghost-input:-webkit-autofill:focus,
+        .ghost-input:-webkit-autofill:active {
+            transition: background-color 5000s ease-in-out 0s;
+            -webkit-text-fill-color: var(--text-white);
+        }
+
+        .outline {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            pointer-events: none;
+            border: 1px solid var(--text-white);
+            border-radius: 4px;
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        .outline legend {
+            margin: 0 auto;
+            padding: 0;
+            height: 0;
+            width: auto;
+            max-width: 0.01px;
+            visibility: hidden;
+            transition: max-width 0.3s ease, padding 0.3s ease;
+            white-space: nowrap;
+            font-size: clamp(0.7rem, 3.5vw, 0.85rem);
+            /* Matches floated label size to create the exact gap width */
+        }
+
+        .ghost-input:focus~.outline legend,
+        .ghost-input:not(:placeholder-shown)~.outline legend {
+            max-width: 100%;
+            padding: 0 0.5rem;
+        }
+
+        .floating-label {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            color: rgba(244, 242, 238, 0.7);
+            pointer-events: none;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+            /* Forces text to remain on a single line */
+            font-size: clamp(0.75rem, 4vw, 1rem);
+            /* Responsive font size to fit within bounds on mobile */
+            max-width: calc(100% - 2rem);
+        }
+
+        .ghost-input:focus~.floating-label,
+        .ghost-input:not(:placeholder-shown)~.floating-label {
+            top: 0;
+            font-size: clamp(0.7rem, 3.5vw, 0.85rem);
+            color: var(--text-white);
+        }
+
+        /* Button Styling */
+        .ghost-button {
+            width: 100%;
+            padding: 1.2rem 1.5rem;
+            background: var(--text-white);
+            color: var(--bg-dark-purple);
+            border: 1px solid var(--text-white);
+            border-radius: 4px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.9rem;
+        }
+
+        .ghost-button:hover {
+            background: transparent;
+            color: var(--text-white);
+        }
+
+        .ghost-button:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+        }
+
+        /* Security: Honeypot field (hidden from humans) */
+        .hp-field {
+            display: none !important;
+            visibility: hidden !important;
+        }
+
+        /* Animations */
+        .fade-in {
+            animation: fadeIn 1.5s ease-in forwards;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes breathe {
+
+            0%,
+            100% {
+                transform: scale(1);
+                opacity: 0.9;
+            }
+
+            50% {
+                transform: scale(1.05);
+                opacity: 1;
+            }
+        }
+
+        .dot {
+            animation: blink 1.4s infinite both;
+        }
+
+        .dot:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .dot:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+
+        @keyframes blink {
+            0% {
+                opacity: 0.2;
+            }
+
+            20% {
+                opacity: 1;
+            }
+
+            100% {
+                opacity: 0.2;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container fade-in">
+        <div class="logo-container">
+            <img src="https://geniuslabsai.io/wp-content/uploads/2026/03/genius-labs-ai-gl-monogram-white.jpg"
+                alt="GL Monogram">
+        </div>
+
+        <h1>Building<span class="dot">.</span><span class="dot">.</span><span class="dot">.</span></h1>
+        <p class="subtext">Genius is in the works.</p>
+
+        <form id="waitlistForm" class="cta-container">
+            <input type="text" name="username" class="hp-field" tabindex="-1" autocomplete="off">
+
+            <input type="hidden" name="ip_address" id="ip_address">
+            <input type="hidden" name="user_agent" id="user_agent">
+            <input type="hidden" name="referrer" id="referrer">
+            <input type="hidden" name="timezone" id="timezone">
+            <input type="hidden" name="language" id="language">
+
+            <input type="hidden" name="submission_url" id="submission_url">
+
+            <input type="hidden" name="utm_source" id="utm_source">
+            <input type="hidden" name="utm_medium" id="utm_medium">
+            <input type="hidden" name="utm_campaign" id="utm_campaign">
+
+            <div class="input-wrapper">
+                <input type="email" name="email" id="email-input" class="ghost-input" placeholder=" " required>
+                <fieldset aria-hidden="true" class="outline">
+                    <legend><span>Enter email for early access</span></legend>
+                </fieldset>
+                <label for="email-input" class="floating-label">Enter email for early access</label>
+            </div>
+
+            <button type="submit" id="submitBtn" class="ghost-button">Notify Me</button>
+        </form>
+    </div>
+
+    <script>
+        /**
+         * Genius Labs AI - Gateway v1.2.0
+         * Handles UTM tracking, Metadata collection, URL capture, and Google Sheets submission.
+         */
+
+        const form = document.getElementById('waitlistForm');
+        const btn = document.getElementById('submitBtn');
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbxq_-IT78fzgWcC884RPORhKmiJaTmg9Yz5feHh6TWrgPKWqdHB4FfNMUJrdcPPC7-p/exec';
+
+        // 1. AUTO-COLLECT USER METADATA (Security & User Behavior)
+        document.getElementById('user_agent').value = navigator.userAgent;
+        document.getElementById('referrer').value = document.referrer || "Direct";
+        document.getElementById('timezone').value = Intl.DateTimeFormat().resolvedOptions().timeZone;
+        document.getElementById('language').value = navigator.language;
+
+        // 2. CAPTURE SUBMISSION URL
+        // Records the exact address (e.g., https://geniuslabs.ai/landing-page-v1)
+        document.getElementById('submission_url').value = window.location.href;
+
+        // 3. UTM TRACKING (Marketing Attribution)
+        const urlParams = new URLSearchParams(window.location.search);
+        document.getElementById('utm_source').value = urlParams.get('utm_source') || 'Direct';
+        document.getElementById('utm_medium').value = urlParams.get('utm_medium') || 'None';
+        document.getElementById('utm_campaign').value = urlParams.get('utm_campaign') || 'Launch_2026';
+
+        // 4. IP ADDRESS CAPTURE (Fraud Detection)
+        fetch('https://api.ipify.org?format=json')
+            .then(res => res.json())
+            .then(data => { document.getElementById('ip_address').value = data.ip; })
+            .catch(() => { document.getElementById('ip_address').value = "Blocked/VPN"; });
+
+        // 5. HANDLE SUBMISSION
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+
+            // Visual feedback - Prevent double submission
+            btn.disabled = true;
+            btn.innerHTML = "Joining the future...";
+
+            // Send data to Google Apps Script via POST
+            fetch(scriptURL, {
+                method: 'POST',
+                mode: 'no-cors', // Bypasses CORS restrictions for Google Apps Script
+                body: new FormData(form)
+            })
+                .then(() => {
+                    // SUCCESS: UI update for the user
+                    btn.innerHTML = "YOU'RE ON THE LIST. UPDATES COMING SOON.";
+                    btn.style.backgroundColor = "transparent";
+                    btn.style.color = "white";
+                    btn.style.borderColor = "rgba(255,255,255,0.3)";
+                    form.querySelector('.input-wrapper').style.display = 'none';
+                })
+                .catch(error => {
+                    // ERROR: Log error and reset button
+                    console.error('Submission Error:', error.message);
+                    btn.innerHTML = "Connection Error. Try again?";
+                    btn.disabled = false;
+                });
+        });
+    </script>
+
+</body>
+
+</html>
