@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genius Labs AI</title>
+    <meta name="title" content="Genius Labs AI — Building... | High-Performance AI Solutions">
+    <meta name="description"
+        content="Experience the next evolution of product-based software. Genius Labs AI is arriving soon. Join the exclusive waitlist for the 2026 reveal.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=DM+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <style>
+        /* ── TOKENS ── */
+        :root {
+            --bg: #0A0A0F;
+            --surface: #13111A;
+            --elevated: #1C1828;
+            --brand: #532E6F;
+            --brand-light: #7B4FA6;
+            --glow: #9B6FCC;
+            --text-primary: #F5F3FF;
+            --text-sec: #B8B0CC;
+            --text-muted: #6E667A;
+            --border: rgba(155, 111, 204, 0.18);
+            --border-hover: rgba(155, 111, 204, 0.45);
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body,
+        html {
+            height: 100%;
+            width: 100%;
+            background: var(--bg);
+            color: var(--text-primary);
+            font-family: 'DM Sans', sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        /* ── BACKGROUND ── */
+        .gl-bg {
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .gl-bg::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(ellipse 80% 60% at 50% 50%, rgba(83, 46, 111, 0.22) 0%, transparent 70%),
+                radial-gradient(ellipse 40% 40% at 15% 85%, rgba(50, 27, 69, 0.28) 0%, transparent 60%),
+                radial-gradient(ellipse 35% 35% at 85% 10%, rgba(123, 79, 166, 0.12) 0%, transparent 60%);
+        }
+
+        .gl-orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.35;
+        }
+
+        .gl-orb-1 {
+            width: 600px;
+            height: 500px;
+            background: radial-gradient(ellipse, rgba(83, 46, 111, 0.5) 0%, transparent 70%);
+            top: -120px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: gl-float 14s ease-in-out infinite;
+        }
+
+        .gl-orb-2 {
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(ellipse, rgba(155, 111, 204, 0.2) 0%, transparent 70%);
+            bottom: 5%;
+            right: 10%;
+            animation: gl-float 10s ease-in-out infinite reverse;
+        }
+
+        @keyframes gl-float {
+
+            0%,
+            100% {
+                transform: translateX(-50%) translateY(0);
+            }
+
+            50% {
+                transform: translateX(-50%) translateY(-28px);
+            }
+        }
+
+        /* ── CONTAINER ── */
+        .gl-container {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 560px;
+            padding: 2rem;
+            width: 100%;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: gl-up 0.9s cubic-bezier(0.4, 0, 0.2, 1) 0.2s forwards;
+        }
+
+        @keyframes gl-up {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ── LOGO ── */
+        .gl-logo-wrap {
+            width: 72px;
+            height: 72px;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            margin-bottom: 2.5rem;
+            box-shadow: 0 0 40px rgba(83, 46, 111, 0.35), 0 8px 24px rgba(0, 0, 0, 0.5);
+            animation: gl-breathe 4s ease-in-out infinite;
+        }
+
+        .gl-logo-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        @keyframes gl-breathe {
+
+            0%,
+            100% {
+                box-shadow: 0 0 40px rgba(83, 46, 111, 0.35), 0 8px 24px rgba(0, 0, 0, 0.5);
+            }
+
+            50% {
+                box-shadow: 0 0 60px rgba(155, 111, 204, 0.5), 0 8px 32px rgba(0, 0, 0, 0.6);
+            }
+        }
+
+        /* ── EYEBROW ── */
+        .gl-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.6875rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--glow);
+            background: rgba(83, 46, 111, 0.2);
+            border: 1px solid rgba(155, 111, 204, 0.28);
+            padding: 5px 14px;
+            border-radius: 4px;
+            margin-bottom: 1.5rem;
+        }
+
+        .gl-eyebrow-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--glow);
+            animation: gl-pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes gl-pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: 0.4;
+                transform: scale(0.7);
+            }
+        }
+
+        /* ── HEADLINE ── */
+        h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(3rem, 8vw, 5.5rem);
+            font-weight: 700;
+            line-height: 1.0;
+            letter-spacing: -0.025em;
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+        }
+
+        .gl-accent {
+            background: linear-gradient(135deg, var(--glow) 0%, var(--text-primary) 60%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .dot {
+            display: inline-block;
+            color: var(--glow);
+            animation: gl-blink 1.4s infinite both;
+            -webkit-text-fill-color: var(--glow);
+        }
+
+        .dot:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .dot:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+
+        @keyframes gl-blink {
+            0% {
+                opacity: 0.2;
+            }
+
+            20% {
+                opacity: 1;
+            }
+
+            100% {
+                opacity: 0.2;
+            }
+        }
+
+        /* ── SUBTEXT ── */
+        .gl-subtext {
+            font-family: 'DM Sans', sans-serif;
+            font-size: clamp(0.9375rem, 2vw, 1.0625rem);
+            color: var(--text-sec);
+            line-height: 1.7;
+            margin-bottom: 2.75rem;
+            max-width: 380px;
+            text-align: center;
+        }
+
+        /* ── FORM ── */
+        .cta-container {
+            width: 100%;
+            max-width: 380px;
+            display: flex;
+            flex-direction: column;
+            gap: 0.875rem;
+        }
+
+        .input-wrapper {
+            position: relative;
+            width: 100%;
+        }
+
+        .ghost-input {
+            width: 100%;
+            padding: 1.125rem 1.25rem;
+            background: transparent;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            color: var(--text-primary);
+            font-family: 'DM Sans', sans-serif;
+            font-size: 0.9375rem;
+            box-sizing: border-box;
+            outline: none;
+            text-align: center;
+            transition: border-color 250ms, box-shadow 250ms;
+        }
+
+        .ghost-input:focus,
+        .ghost-input:not(:placeholder-shown) {
+            border-color: var(--border-hover);
+            border-top-color: transparent;
+            box-shadow: 0 0 0 3px rgba(155, 111, 204, 0.12);
+        }
+
+        .ghost-input::placeholder {
+            color: transparent;
+        }
+
+        .ghost-input:-webkit-autofill,
+        .ghost-input:-webkit-autofill:hover,
+        .ghost-input:-webkit-autofill:focus,
+        .ghost-input:-webkit-autofill:active {
+            -webkit-box-shadow: 0 0 0 1000px #0A0A0F inset !important;
+            box-shadow: 0 0 0 1000px #0A0A0F inset !important;
+            -webkit-text-fill-color: var(--text-primary) !important;
+            caret-color: var(--text-primary);
+        }
+
+        .outline {
+            display: none !important;
+            border: none !important;
+        }
+
+        .floating-label {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            color: var(--text-muted);
+            pointer-events: none;
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+            white-space: nowrap;
+            font-family: 'DM Sans', sans-serif;
+            font-size: clamp(0.75rem, 4vw, 0.9375rem);
+            max-width: calc(100% - 2rem);
+            background: transparent;
+            padding: 0 16px;
+        }
+
+        .ghost-input:focus~.floating-label,
+        .ghost-input:not(:placeholder-shown)~.floating-label {
+            top: 0;
+            font-size: 0.7rem;
+            color: var(--glow);
+            background: transparent;
+        }
+
+        /* Submit button */
+        .ghost-button {
+            width: 100%;
+            padding: 1.125rem 1.25rem;
+            background: linear-gradient(135deg, var(--brand) 0%, var(--brand-light) 100%);
+            color: var(--text-primary);
+            border: 1px solid rgba(155, 111, 204, 0.4);
+            border-radius: 8px;
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 250ms cubic-bezier(0.4, 0, 0.2, 1);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-size: 0.8125rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ghost-button::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, transparent 60%);
+            opacity: 0;
+            transition: opacity 250ms;
+        }
+
+        .ghost-button:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 32px rgba(83, 46, 111, 0.55);
+        }
+
+        .ghost-button:hover::before {
+            opacity: 1;
+        }
+
+        .ghost-button:disabled {
+            opacity: 0.65;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        /* Back to home */
+        .gl-back-link {
+            position: fixed;
+            top: 1.25rem;
+            left: 1.5rem;
+            z-index: 10;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: color 200ms;
+        }
+
+        .gl-back-link:hover {
+            color: var(--glow);
+        }
+
+        /* Consent checkbox */
+        .gl-consent {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            cursor: pointer;
+            text-align: left;
+        }
+
+        .gl-consent-check {
+            margin-top: 3px;
+            flex-shrink: 0;
+            width: 15px;
+            height: 15px;
+            accent-color: var(--glow);
+            cursor: pointer;
+        }
+
+        .gl-consent-text {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        .gl-consent-text a {
+            color: var(--glow);
+            text-decoration: none;
+        }
+
+        .gl-consent-text a:hover {
+            text-decoration: underline;
+        }
+
+        /* Divider + note */
+        .gl-divider {
+            width: 100%;
+            max-width: 380px;
+            height: 1px;
+            margin: 2.5rem 0 0;
+            background: linear-gradient(90deg, transparent, rgba(155, 111, 204, 0.2), transparent);
+        }
+
+        .gl-note {
+            margin-top: 1.25rem;
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            letter-spacing: 0.02em;
+        }
+
+        .gl-legal-links {
+            margin-top: 0.625rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+
+        .gl-legal-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: color 200ms;
+        }
+
+        .gl-legal-links a:hover {
+            color: var(--glow);
+        }
+
+        /* ── TOAST NOTIFICATION ── */
+        .gl-toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(20px);
+            background: #1A1A1A;
+            border-radius: 16px;
+            padding: 1rem 1.25rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            font-family: 'DM Sans', sans-serif;
+            color: #F5F3FF;
+            box-shadow: 0 16px 48px rgba(0, 0, 0, 0.7);
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 300ms cubic-bezier(0.4, 0, 0.2, 1),
+                transform 300ms cubic-bezier(0.4, 0, 0.2, 1);
+            z-index: 100;
+            max-width: 320px;
+            width: calc(100vw - 3rem);
+            text-align: left;
+        }
+
+        .gl-toast.gl-toast--show {
+            opacity: 1;
+            pointer-events: auto;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        .gl-toast-icon {
+            width: 22px;
+            height: 22px;
+            flex-shrink: 0;
+            background: #E05353;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 1px;
+        }
+
+        .gl-toast-body {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+
+        .gl-toast-title {
+            font-size: 0.9375rem;
+            font-weight: 700;
+            color: #E05353;
+            line-height: 1.2;
+        }
+
+        .gl-toast-desc {
+            font-size: 0.8125rem;
+            color: #F5F3FF;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Back to main site — hidden until successful submission -->
+    <a href="https://geniuslabsai.io/" class="gl-back-link" id="gl-back-link" style="display:none;">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <path d="M9 2L4 7l5 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+        </svg>
+        Back to Home
+    </a>
+    <div class="gl-bg">
+        <div class="gl-orb gl-orb-1"></div>
+        <div class="gl-orb gl-orb-2"></div>
+    </div>
+
+    <!-- Toast notification — shown on validation errors -->
+    <div class="gl-toast" id="gl-toast" role="alert" aria-live="assertive">
+        <div class="gl-toast-icon">
+            <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
+                <path d="M2 2l6 6M8 2L2 8" stroke="#fff" stroke-width="1.6" stroke-linecap="round" />
+            </svg>
+        </div>
+        <div class="gl-toast-body">
+            <div class="gl-toast-title">Something Went Wrong</div>
+            <div class="gl-toast-desc" id="gl-toast-msg">Please enter a valid email address.</div>
+        </div>
+    </div>
+
+    <div class="gl-container">
+
+        <!-- Logo -->
+        <div class="gl-logo-wrap">
+            <img src="https://geniuslabsai.io/wp-content/uploads/2026/03/genius-labs-ai-gl-monogram-white.jpg"
+                alt="GL Monogram">
+        </div>
+
+        <!-- Eyebrow badge -->
+        <div class="gl-eyebrow">
+            <span class="gl-eyebrow-dot"></span>
+            Coming Soon
+        </div>
+
+        <!-- Headline -->
+        <h1>
+            <span class="gl-accent">Building</span><span class="dot">.</span><span class="dot">.</span><span
+                class="dot">.</span>
+        </h1>
+
+        <!-- Subtext -->
+        <p class="gl-subtext">Genius is in the works. Join the waitlist for early access to the 2026 reveal.</p>
+
+        <!-- Waitlist form -->
+        <form id="waitlistForm" class="cta-container" novalidate>
+            <input type="text" name="username" class="hp-field" tabindex="-1" autocomplete="off"
+                style="display:none!important;visibility:hidden!important;position:absolute!important;width:0!important;height:0!important;overflow:hidden!important;opacity:0!important;pointer-events:none!important;">
+
+            <input type="hidden" name="ip_address" id="ip_address">
+            <input type="hidden" name="user_agent" id="user_agent">
+            <input type="hidden" name="referrer" id="referrer">
+            <input type="hidden" name="timezone" id="timezone">
+            <input type="hidden" name="language" id="language">
+            <input type="hidden" name="submission_url" id="submission_url">
+            <input type="hidden" name="utm_source" id="utm_source">
+            <input type="hidden" name="utm_medium" id="utm_medium">
+            <input type="hidden" name="utm_campaign" id="utm_campaign">
+
+            <div class="input-wrapper">
+                <input type="email" name="email" id="email-input" class="ghost-input" placeholder=" " autocomplete="off"
+                    required>
+                <label for="email-input" class="floating-label">Enter email for early access</label>
+            </div>
+
+            <button type="submit" id="submitBtn" class="ghost-button">Notify Me</button>
+
+            <!-- Consent checkbox — required for CASL compliance -->
+            <label class="gl-consent">
+                <input type="checkbox" id="consentCheck" class="gl-consent-check">
+                <span class="gl-consent-text">
+                    I agree to receive updates from Genius Labs AI and accept the
+                    <a href="https://geniuslabsai.io/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>,
+                    <a href="https://geniuslabsai.io/terms-of-service/" target="_blank" rel="noopener">Terms of
+                        Service</a>, and
+                    <a href="https://geniuslabsai.io/cookie-policy/" target="_blank" rel="noopener">Cookie Policy</a>.
+                </span>
+            </label>
+        </form>
+
+        <div class="gl-divider"></div>
+        <p class="gl-note">Genius Labs AI Inc. · Burlington, Ontario, Canada</p>
+
+        <!-- Legal links — hidden before submission, revealed after success -->
+        <div class="gl-legal-links" id="gl-legal-links" style="display:none;">
+            <a href="https://geniuslabsai.io/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>
+            <span>·</span>
+            <a href="https://geniuslabsai.io/terms-of-service/" target="_blank" rel="noopener">Terms of Service</a>
+            <span>·</span>
+            <a href="https://geniuslabsai.io/cookie-policy/" target="_blank" rel="noopener">Cookie Policy</a>
+        </div>
+
+    </div>
+
+    <script>
+        /**
+         * ============================================================
+         * SCRIPT: Gateway — Waitlist Form Handler
+         * FILE:   coming-soon.html
+         * VERSION: 1.3.0
+         *
+         * PURPOSE:
+         *   Handles waitlist form submission for the Genius Labs AI
+         *   pre-launch coming soon page. Collects user metadata and
+         *   sends structured data to a Google Apps Script endpoint.
+         *
+         * FEATURES:
+         *   1. Auto-collect user metadata (user agent, timezone, language)
+         *   2. Capture submission URL for source tracking
+         *   3. UTM parameter tracking for marketing attribution
+         *   4. IP address capture via ipify API for fraud detection
+         *   5. Honeypot field for basic bot protection
+         *   6. Email format validation with toast notification
+         *   7. Google Sheets submission via Apps Script POST
+         *   8. Visual success/error feedback on the submit button
+         *   9. Legal links revealed only after successful submission
+         *
+         * ENDPOINT:
+         *   Google Apps Script — Google Sheets integration
+         *
+         * DEPENDENCIES:
+         *   - ipify.org (IP capture, public API, no key required)
+         *   - Google Apps Script (spreadsheet logging)
+         * ============================================================
+         */
+
+        const form = document.getElementById('waitlistForm');
+        const btn = document.getElementById('submitBtn');
+        const toast = document.getElementById('gl-toast');
+        const toastMsg = document.getElementById('gl-toast-msg');
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbxq_-IT78fzgWcC884RPORhKmiJaTmg9Yz5feHh6TWrgPKWqdHB4FfNMUJrdcPPC7-p/exec';
+
+        // TOAST HELPER — shows message, auto-dismisses after 3.5s
+        let toastTimer;
+        function showToast(msg) {
+            toastMsg.textContent = msg;
+            toast.classList.add('gl-toast--show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('gl-toast--show'), 3500);
+        }
+
+        // 1. AUTO-COLLECT USER METADATA
+        document.getElementById('user_agent').value = navigator.userAgent;
+        document.getElementById('referrer').value = document.referrer || "Direct";
+        document.getElementById('timezone').value = Intl.DateTimeFormat().resolvedOptions().timeZone;
+        document.getElementById('language').value = navigator.language;
+
+        // 2. CAPTURE SUBMISSION URL
+        document.getElementById('submission_url').value = window.location.href;
+
+        // 3. UTM TRACKING
+        const urlParams = new URLSearchParams(window.location.search);
+        document.getElementById('utm_source').value = urlParams.get('utm_source') || 'Direct';
+        document.getElementById('utm_medium').value = urlParams.get('utm_medium') || 'None';
+        document.getElementById('utm_campaign').value = urlParams.get('utm_campaign') || 'Launch_2026';
+
+        // 4. IP ADDRESS CAPTURE
+        fetch('https://api.ipify.org?format=json')
+            .then(res => res.json())
+            .then(data => { document.getElementById('ip_address').value = data.ip; })
+            .catch(() => { document.getElementById('ip_address').value = "Blocked/VPN"; });
+
+        // 5. HANDLE SUBMISSION
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+
+            // 6. EMAIL FORMAT VALIDATION
+            const emailVal = document.getElementById('email-input').value.trim();
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+            if (!emailRegex.test(emailVal)) {
+                showToast('Please enter a valid email address.');
+                return;
+            }
+
+            // 6b. CONSENT VALIDATION — CASL requires explicit opt-in
+            if (!document.getElementById('consentCheck').checked) {
+                showToast('Please accept the Privacy Policy to continue.');
+                return;
+            }
+
+            // Visual feedback — prevent double submission
+            btn.disabled = true;
+            btn.innerHTML = "Joining the future...";
+
+            // Send data to Google Apps Script via POST
+            fetch(scriptURL, {
+                method: 'POST',
+                mode: 'no-cors',
+                body: new FormData(form)
+            })
+                .then(() => {
+                    // SUCCESS: UI update
+                    btn.innerHTML = "YOU'RE ON THE LIST. UPDATES COMING SOON.";
+                    btn.style.background = "transparent";
+                    btn.style.color = "white";
+                    btn.style.borderColor = "rgba(255,255,255,0.3)";
+                    form.querySelector('.input-wrapper').style.display = 'none';
+                    form.querySelector('.gl-consent').style.display = 'none';
+                    // Reveal back link and legal links after submission
+                    document.getElementById('gl-back-link').style.display = 'inline-flex';
+                    document.getElementById('gl-legal-links').style.display = 'flex';
+                })
+                .catch(error => {
+                    console.error('Submission Error:', error.message);
+                    btn.innerHTML = "Connection Error. Try again?";
+                    btn.disabled = false;
+                });
+        });
+    </script>
+
+</body>
+
+</html>
