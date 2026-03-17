@@ -1,21 +1,20 @@
 <!--
   ============================================================
-  SECTION: footer.html
-  PURPOSE:  Site footer — logo, nav columns, copyright
-  PASTE:    Copy everything into the LAST Elementor HTML block.
-  COMPONENTS USED:
-    - components/menu/nav.html → logo pattern reused
-  CUSTOMIZE:
-    - Update link hrefs and labels in each column
-    - Change social icon links
-    - Update copyright year and company name
-    - Add/remove footer columns as needed
+  COMPONENT: footer.html
+  PURPOSE:   Site footer — logo, nav columns, copyright
+  PASTE:     Copy everything into the LAST Elementor HTML block.
+  SECTION ID: #footer
   ============================================================
 -->
 
-<footer class="gl-footer">
+<footer class="gl-footer" id="footer">
 
-  <!-- TOP BORDER -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=DM+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!-- TOP RULE -->
   <div class="gl-footer-rule"></div>
 
   <div class="gl-footer-inner">
@@ -23,28 +22,41 @@
     <!-- BRAND COLUMN -->
     <div class="gl-footer-brand">
       <a href="/" class="gl-footer-logo">
-        <span class="gl-footer-logo-mark">GL</span>
-        <span class="gl-footer-logo-name">Genius Labs</span>
+        <div class="gl-footer-logo-wrap">
+          <img src="http://geniuslabsai.io/wp-content/uploads/2026/03/genius-labs-ai-gl-monogram-white.jpg"
+            alt="Genius Labs AI" class="gl-footer-logo-img" width="36" height="36">
+        </div>
+        <span class="gl-footer-logo-name">Genius Labs AI</span>
       </a>
       <p class="gl-footer-tagline">
-        AI tools for teams who build things that matter.
+        AI software built for real business operations.
+        Burlington-based. Product-first.
       </p>
-      <!-- SOCIAL LINKS -->
       <div class="gl-footer-social">
-        <a href="#" aria-label="Twitter/X" class="gl-footer-social-link">
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-            <path d="M12.5 2h2.3L10 7.3 15.5 14h-4.1l-3.4-4.4L4 14H1.7l5.2-5.9L1.3 2h4.2l3 4 3-4z" fill="currentColor"/>
+        <!-- X / Twitter -->
+        <a href="https://x.com/AgentGeniusAI" aria-label="X / Twitter" class="gl-footer-social-link" target="_blank"
+          rel="noopener">
+          <svg width="15" height="15" viewBox="0 0 15 15" fill="none">
+            <path d="M11.5 1.5h2.1L9.2 6.8 14.2 13.5H10L7 9.3 3.6 13.5H1.5l4.8-5.5L1.2 1.5H5.5L8.2 5.4l3.3-3.9z"
+              fill="currentColor" />
           </svg>
         </a>
-        <a href="#" aria-label="LinkedIn" class="gl-footer-social-link">
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-            <rect x="1.5" y="1.5" width="13" height="13" rx="2.5" stroke="currentColor" stroke-width="1.3"/>
-            <path d="M4 6.5v5M4 4v.5M7 11.5V9a1.5 1.5 0 013 0v2.5M7 6.5v5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/company/genius-labs-ai/" aria-label="LinkedIn" class="gl-footer-social-link"
+          target="_blank" rel="noopener">
+          <svg width="15" height="15" viewBox="0 0 15 15" fill="none">
+            <rect x="1" y="1" width="13" height="13" rx="2.5" stroke="currentColor" stroke-width="1.2" />
+            <path d="M3.5 6v5.5M3.5 3.5v.5M6.5 11.5V9a2 2 0 014 0v2.5M6.5 6v5.5" stroke="currentColor"
+              stroke-width="1.2" stroke-linecap="round" />
           </svg>
         </a>
-        <a href="#" aria-label="GitHub" class="gl-footer-social-link">
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-            <path d="M8 1.5a6.5 6.5 0 00-2.05 12.67c.32.06.44-.14.44-.31v-1.1C4.3 13.1 3.93 12 3.93 12c-.3-.76-.73-.96-.73-.96-.6-.4.04-.4.04-.4.66.05 1.01.68 1.01.68.59 1 1.54.72 1.92.55.06-.43.23-.72.42-.89-1.46-.17-3-.73-3-3.24 0-.72.25-1.3.68-1.76-.07-.17-.29-.83.06-1.73 0 0 .56-.18 1.82.68A6.3 6.3 0 018 5.16c.56 0 1.13.08 1.65.22 1.26-.86 1.82-.68 1.82-.68.36.9.13 1.56.07 1.73.42.46.67 1.04.67 1.76 0 2.52-1.54 3.07-3.01 3.23.24.2.45.6.45 1.22v1.8c0 .17.11.38.44.31A6.5 6.5 0 008 1.5z" fill="currentColor"/>
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/agentgenius.ai/" aria-label="Instagram" class="gl-footer-social-link"
+          target="_blank" rel="noopener">
+          <svg width="15" height="15" viewBox="0 0 15 15" fill="none">
+            <rect x="1" y="1" width="13" height="13" rx="4" stroke="currentColor" stroke-width="1.2" />
+            <circle cx="7.5" cy="7.5" r="3" stroke="currentColor" stroke-width="1.2" />
+            <circle cx="11" cy="4" r="0.75" fill="currentColor" />
           </svg>
         </a>
       </div>
@@ -56,32 +68,26 @@
       <div class="gl-footer-col">
         <h4 class="gl-footer-col-title">Product</h4>
         <ul>
-          <li><a href="#features">Features</a></li>
-          <li><a href="#pricing">Pricing</a></li>
-          <li><a href="#">Changelog</a></li>
-          <li><a href="#">Roadmap</a></li>
-          <li><a href="#">Status</a></li>
+          <li><a href="https://geniuslabsai.io/#platforms">AI Platforms</a></li>
+          <li><a href="https://geniuslabsai.io/#why-adopt">Why AI</a></li>
         </ul>
       </div>
 
       <div class="gl-footer-col">
         <h4 class="gl-footer-col-title">Company</h4>
         <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#">Blog</a></li>
-          <li><a href="#">Careers</a></li>
-          <li><a href="#">Press</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="https://geniuslabsai.io/#about">About</a></li>
+          <li><a href="https://geniuslabsai.io/#bring-ai">Contact</a></li>
         </ul>
       </div>
 
       <div class="gl-footer-col">
         <h4 class="gl-footer-col-title">Legal</h4>
         <ul>
-          <li><a href="#">Privacy Policy</a></li>
-          <li><a href="#">Terms of Service</a></li>
-          <li><a href="#">Cookie Policy</a></li>
-          <li><a href="#">Security</a></li>
+          <li><a href="https://geniuslabsai.io/privacy-policy/">Privacy Policy</a></li>
+          <li><a href="https://geniuslabsai.io/terms-of-service/">Terms of Service</a></li>
+          <li><a href="https://geniuslabsai.io/cookie-policy/">Cookie Policy</a></li>
+          <li><a href="https://geniuslabsai.io/security/">Security</a></li>
         </ul>
       </div>
 
@@ -91,102 +97,199 @@
   <!-- BOTTOM BAR -->
   <div class="gl-footer-bottom">
     <span class="gl-footer-copy">
-      © <span id="gl-footer-year">2025</span> Genius Labs AI. All rights reserved.
+      © <span id="gl-year">2025</span> Genius Labs AI Inc. All rights reserved.
     </span>
-    <span class="gl-footer-made">
-      Built with intention.
-    </span>
+    <span class="gl-footer-made">Burlington, ON · Canada · Built with intention.</span>
   </div>
 
 </footer>
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=DM+Sans:wght@400;500;600&display=swap');
+  /* RESET */
+  .gl-footer *,
+  .gl-footer *::before,
+  .gl-footer *::after {
+    box-sizing: border-box;
+  }
 
-.gl-footer {
-  background: #0A0A0F;
-  padding: 0 clamp(1.5rem,5vw,4rem);
-  position: relative;
-}
+  .gl-footer h4,
+  .gl-footer p,
+  .gl-footer ul {
+    margin: 0;
+    padding: 0;
+  }
 
-/* TOP BORDER */
-.gl-footer-rule {
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(155,111,204,0.3), transparent);
-  margin-bottom: 4rem;
-}
+  .gl-footer ul {
+    list-style: none;
+  }
 
-/* INNER */
-.gl-footer-inner {
-  max-width: 1200px; margin: 0 auto;
-  display: grid;
-  grid-template-columns: 280px 1fr;
-  gap: 4rem;
-  padding-bottom: 3rem;
-}
-@media (max-width: 768px) {
-  .gl-footer-inner { grid-template-columns: 1fr; gap: 2.5rem; }
-}
+  /* FOOTER */
+  .gl-footer {
+    background: #0A0A0F;
+    padding: 0 clamp(1.5rem, 5vw, 4rem);
+    margin: 0;
+  }
 
-/* BRAND */
-.gl-footer-logo {
-  display: inline-flex; align-items: center; gap: 10px;
-  text-decoration: none; margin-bottom: 1rem;
-}
-.gl-footer-logo-mark {
-  width: 36px; height: 36px;
-  background: linear-gradient(135deg, #532E6F, #7B4FA6);
-  border-radius: 8px;
-  display: flex; align-items: center; justify-content: center;
-  font-family: 'Cormorant Garamond', serif; font-size: 1rem; font-weight: 600;
-  color: #F5F3FF; letter-spacing: 0.05em;
-  border: 1px solid rgba(155,111,204,0.4);
-}
-.gl-footer-logo-name {
-  font-family: 'DM Sans', sans-serif; font-size: 0.9375rem; font-weight: 600;
-  color: #F5F3FF; letter-spacing: -0.01em;
-}
-.gl-footer-tagline {
-  font-family: 'DM Sans', sans-serif; font-size: 0.875rem;
-  color: #6E667A; line-height: 1.65; margin: 0 0 1.5rem;
-}
-.gl-footer-social { display: flex; gap: 8px; }
-.gl-footer-social-link {
-  width: 34px; height: 34px; border-radius: 8px;
-  background: rgba(28,24,40,0.8);
-  border: 1px solid rgba(155,111,204,0.18);
-  display: flex; align-items: center; justify-content: center;
-  color: #6E667A; text-decoration: none;
-  transition: all 200ms;
-}
-.gl-footer-social-link:hover { color: #9B6FCC; border-color: rgba(155,111,204,0.45); background: rgba(83,46,111,0.2); }
+  /* TOP RULE */
+  .gl-footer-rule {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(155, 111, 204, 0.3), transparent);
+    margin-bottom: 4rem;
+  }
 
-/* NAV */
-.gl-footer-nav { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
-@media (max-width: 560px) { .gl-footer-nav { grid-template-columns: repeat(2, 1fr); } }
-.gl-footer-col-title {
-  font-family: 'DM Sans', sans-serif; font-size: 0.75rem; font-weight: 700;
-  letter-spacing: 0.09em; text-transform: uppercase; color: #F5F3FF;
-  margin: 0 0 1rem;
-}
-.gl-footer-col ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.6rem; }
-.gl-footer-col a {
-  font-family: 'DM Sans', sans-serif; font-size: 0.875rem;
-  color: #6E667A; text-decoration: none; transition: color 200ms;
-}
-.gl-footer-col a:hover { color: #B8B0CC; }
+  @media (max-width: 768px) {
+    .gl-footer-rule {
+      margin-bottom: 2rem;
+    }
+  }
 
-/* BOTTOM */
-.gl-footer-bottom {
-  max-width: 1200px; margin: 0 auto;
-  padding: 1.5rem 0 2rem;
-  border-top: 1px solid rgba(155,111,204,0.08);
-  display: flex; align-items: center; justify-content: space-between;
-  flex-wrap: wrap; gap: 1rem;
-  font-family: 'DM Sans', sans-serif; font-size: 0.8125rem; color: #3A3545;
-}
+  /* INNER */
+  .gl-footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 4rem;
+    padding-bottom: 3rem;
+  }
+
+  @media (max-width: 768px) {
+    .gl-footer-inner {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      padding-bottom: 2rem;
+    }
+  }
+
+  /* BRAND */
+  .gl-footer-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    margin-bottom: 1.125rem;
+  }
+
+  .gl-footer-logo-wrap {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    overflow: hidden;
+    flex-shrink: 0;
+    border: 1px solid rgba(155, 111, 204, 0.3);
+  }
+
+  .gl-footer-logo-img {
+    width: 36px;
+    height: 36px;
+    display: block;
+    object-fit: cover;
+  }
+
+  .gl-footer-logo-name {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: #F5F3FF;
+    letter-spacing: -0.01em;
+  }
+
+  .gl-footer-tagline {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.875rem;
+    color: #6E667A;
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+  }
+
+  /* SOCIAL */
+  .gl-footer-social {
+    display: flex;
+    gap: 8px;
+  }
+
+  .gl-footer-social-link {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: rgba(28, 24, 40, 0.8);
+    border: 1px solid rgba(155, 111, 204, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6E667A;
+    text-decoration: none;
+    transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .gl-footer-social-link:hover {
+    color: #9B6FCC;
+    border-color: rgba(155, 111, 204, 0.4);
+    background: rgba(83, 46, 111, 0.2);
+    transform: translateY(-2px);
+  }
+
+  /* NAV GRID */
+  .gl-footer-nav {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+
+  @media (max-width: 480px) {
+    .gl-footer-nav {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  .gl-footer-col-title {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #F5F3FF;
+    margin-bottom: 1.125rem;
+  }
+
+  .gl-footer-col ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+  }
+
+  .gl-footer-col a {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.875rem;
+    color: #6E667A;
+    text-decoration: none;
+    transition: color 200ms;
+    display: inline-flex;
+    align-items: center;
+    gap: 0;
+  }
+
+  .gl-footer-col a:hover {
+    color: #B8B0CC;
+  }
+
+  /* BOTTOM BAR */
+  .gl-footer-bottom {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1.5rem 0 2.5rem;
+    border-top: 1px solid rgba(155, 111, 204, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.8125rem;
+    color: #3A3545;
+  }
 </style>
 
 <script>
-document.getElementById('gl-footer-year').textContent = new Date().getFullYear();
+  document.getElementById('gl-year').textContent = new Date().getFullYear();
 </script>
