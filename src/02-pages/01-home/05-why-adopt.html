@@ -1,37 +1,14 @@
-<!--
-  ============================================================
-  SECTION: why-adopt.html
-  PURPOSE:  Three sections merged into one:
-            1. "Why Companies Adopt AI Platforms" — 5-card benefits grid
-            2. "Built as Scalable AI Software"    — numbered steps + growth card
-            3. "Building the Infrastructure Layer" — vision statement + visual
-  PASTE:    Copy everything into Elementor HTML widget.
-  COMPONENTS USED:
-    - components/badges/badge.html       → .gl-badge
-    - components/dividers/section-divider.html → .gl-divider.fade
-    - components/cards/feature-card.html → pattern reference
-  SECTION ID: #why-adopt
-  NOTE (Image 3): Replace .gl-vision-visual with a real <img> tag
-                  pointing to your futuristic city illustration.
-                  Remove .gl-vision-visual-mock and its style block.
-  ============================================================
--->
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 
 <section class="gl-why" id="why-adopt">
 
-  <!-- AMBIENT -->
   <div class="gl-why-glow gl-why-glow-1"></div>
   <div class="gl-why-glow gl-why-glow-2"></div>
   <div class="gl-why-glow gl-why-glow-3"></div>
 
   <div class="gl-why-inner">
 
-    <!-- ════════════════════════════════════
-         BLOCK 1 — WHY COMPANIES ADOPT AI
-         ════════════════════════════════════ -->
     <div class="gl-why-block" id="benefits">
       <div class="gl-why-block-header">
         <span class="gl-badge">How Businesses Benefit</span>
@@ -41,7 +18,6 @@
         </h2>
       </div>
 
-      <!-- 3-col top row -->
       <div class="gl-benefits-grid">
 
         <div class="gl-benefit-card">
@@ -79,7 +55,6 @@
           <p class="gl-benefit-desc">Let AI handle the repetitive work so your team can focus on what matters most.</p>
         </div>
 
-        <!-- 2-col bottom row — centered via grid -->
         <div class="gl-benefit-card gl-benefit-card--offset">
           <div class="gl-benefit-icon">
             <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
@@ -107,12 +82,8 @@
       </div>
     </div>
 
-    <!-- DIVIDER -->
     <div class="gl-divider fade"></div>
 
-    <!-- ════════════════════════════════════
-         BLOCK 2 — BUILT AS SCALABLE SOFTWARE
-         ════════════════════════════════════ -->
     <div class="gl-why-block" id="business-model">
       <div class="gl-why-block-header">
         <span class="gl-badge">Business Model</span>
@@ -124,7 +95,6 @@
 
       <div class="gl-model-layout">
 
-        <!-- LEFT — numbered steps -->
         <div class="gl-model-left">
           <p class="gl-model-intro">
             Genius Labs AI develops its technology through a product-first model.
@@ -163,7 +133,6 @@
           </div>
         </div>
 
-        <!-- RIGHT — growth path card -->
         <div class="gl-growth-card">
           <div class="gl-growth-card-glow"></div>
           <div class="gl-growth-card-content">
@@ -191,15 +160,10 @@
       </div>
     </div>
 
-    <!-- DIVIDER -->
     <div class="gl-divider fade"></div>
 
-    <!-- ════════════════════════════════════
-         BLOCK 3 — INFRASTRUCTURE VISION
-         ════════════════════════════════════ -->
     <div class="gl-why-block gl-vision-block" id="vision">
 
-      <!-- LEFT — text -->
       <div class="gl-vision-text">
         <span class="gl-badge">Vision</span>
         <h2 class="gl-why-headline" style="margin-top:1.25rem">
@@ -218,17 +182,9 @@
         </blockquote>
       </div>
 
-      <!-- RIGHT — visual (replace with <img> when ready) -->
       <div class="gl-vision-visual" aria-hidden="true">
-        <!--
-          TO USE A REAL IMAGE:
-          Remove the entire .gl-vision-visual-mock div and replace with:
-          <img src="YOUR-IMAGE-URL" alt="Futuristic AI infrastructure cityscape"
-               style="width:100%;height:100%;object-fit:cover;border-radius:16px;">
-        -->
         <div class="gl-vision-visual-mock">
           <svg width="100%" height="100%" viewBox="0 0 520 400" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <!-- Dark sky gradient -->
             <defs>
               <radialGradient id="skyGrad" cx="60%" cy="30%" r="70%">
                 <stop offset="0%" stop-color="#1C1040"/>
@@ -247,14 +203,11 @@
             <rect width="520" height="400" fill="url(#skyGrad)"/>
             <ellipse cx="260" cy="240" rx="220" ry="120" fill="url(#glowCenter)"/>
 
-            <!-- Grid roads -->
             <g opacity="0.35" stroke="#9B6FCC" stroke-width="0.6">
-              <!-- Horizontal -->
               <line x1="0" y1="220" x2="520" y2="220"/>
               <line x1="0" y1="260" x2="520" y2="260"/>
               <line x1="0" y1="300" x2="520" y2="300"/>
               <line x1="0" y1="340" x2="520" y2="340"/>
-              <!-- Vertical perspective -->
               <line x1="260" y1="120" x2="0"   y2="400"/>
               <line x1="260" y1="120" x2="130" y2="400"/>
               <line x1="260" y1="120" x2="260" y2="400"/>
@@ -262,7 +215,6 @@
               <line x1="260" y1="120" x2="520" y2="400"/>
             </g>
 
-            <!-- Light trails on roads -->
             <g filter="url(#glow)" opacity="0.7">
               <path d="M260 140 L80 400" stroke="#9B6FCC" stroke-width="1.5" stroke-dasharray="8 12" opacity="0.6"/>
               <path d="M260 140 L440 400" stroke="#7B4FA6" stroke-width="1.5" stroke-dasharray="6 14" opacity="0.5"/>
@@ -271,13 +223,11 @@
               <path d="M260 140 L360 400" stroke="#532E6F" stroke-width="1" stroke-dasharray="5 15" opacity="0.4"/>
             </g>
 
-            <!-- Buildings left -->
             <g opacity="0.6">
               <rect x="20"  y="160" width="18" height="240" fill="#130F1D" stroke="#532E6F" stroke-width="0.5"/>
               <rect x="50"  y="130" width="14" height="270" fill="#1C1040" stroke="#7B4FA6" stroke-width="0.5"/>
               <rect x="76"  y="170" width="22" height="230" fill="#130F1D" stroke="#532E6F" stroke-width="0.5"/>
               <rect x="110" y="145" width="16" height="255" fill="#1C1040" stroke="#532E6F" stroke-width="0.5"/>
-              <!-- Window lights -->
               <rect x="24"  y="170" width="3" height="2" fill="#9B6FCC" opacity="0.7"/>
               <rect x="30"  y="185" width="3" height="2" fill="#7B4FA6" opacity="0.5"/>
               <rect x="54"  y="145" width="3" height="2" fill="#9B6FCC" opacity="0.8"/>
@@ -285,13 +235,11 @@
               <rect x="88"  y="195" width="3" height="2" fill="#7B4FA6" opacity="0.5"/>
             </g>
 
-            <!-- Buildings right -->
             <g opacity="0.6">
               <rect x="380" y="155" width="18" height="245" fill="#130F1D" stroke="#532E6F" stroke-width="0.5"/>
               <rect x="410" y="125" width="14" height="275" fill="#1C1040" stroke="#7B4FA6" stroke-width="0.5"/>
               <rect x="436" y="165" width="22" height="235" fill="#130F1D" stroke="#532E6F" stroke-width="0.5"/>
               <rect x="470" y="140" width="16" height="260" fill="#1C1040" stroke="#532E6F" stroke-width="0.5"/>
-              <!-- Window lights -->
               <rect x="384" y="165" width="3" height="2" fill="#9B6FCC" opacity="0.7"/>
               <rect x="414" y="140" width="3" height="2" fill="#9B6FCC" opacity="0.8"/>
               <rect x="440" y="175" width="3" height="2" fill="#7B4FA6" opacity="0.5"/>
@@ -299,23 +247,18 @@
               <rect x="474" y="155" width="3" height="2" fill="#7B4FA6" opacity="0.5"/>
             </g>
 
-            <!-- Center tall spire -->
             <g filter="url(#glow)">
               <rect x="246" y="60" width="28" height="340" fill="#1C1040" stroke="#9B6FCC" stroke-width="0.8" opacity="0.9"/>
               <rect x="252" y="40" width="16" height="60" fill="#241D35" stroke="#9B6FCC" stroke-width="0.6"/>
               <circle cx="260" cy="38" r="4" fill="#9B6FCC" opacity="0.9"/>
-              <!-- Spire glow -->
               <line x1="260" y1="38" x2="260" y2="38" stroke="#9B6FCC" stroke-width="6" opacity="0.2"/>
-              <!-- Horizontal rings -->
               <rect x="238" y="100" width="44" height="3" fill="#532E6F" opacity="0.7"/>
               <rect x="242" y="160" width="36" height="2" fill="#532E6F" opacity="0.5"/>
               <rect x="240" y="230" width="40" height="2" fill="#532E6F" opacity="0.4"/>
             </g>
 
-            <!-- Fog / atmosphere at bottom -->
             <rect x="0" y="320" width="520" height="80" fill="url(#skyGrad)" opacity="0.6"/>
 
-            <!-- Stars -->
             <g fill="#F5F3FF">
               <circle cx="40"  cy="30"  r="0.8" opacity="0.6"/>
               <circle cx="100" cy="15"  r="1"   opacity="0.8"/>
@@ -329,14 +272,12 @@
             </g>
           </svg>
         </div>
-        <!-- Diagonal clip overlay matching original's angled split -->
         <div class="gl-vision-visual-overlay"></div>
       </div>
 
     </div>
 
-  </div><!-- /gl-why-inner -->
-</section>
+  </div></section>
 
 <style>
 /* RESET */
@@ -421,8 +362,8 @@
 }
 
 /* ════════════════════════════════
-   BLOCK 1 — BENEFITS GRID
-   ════════════════════════════════ */
+    BLOCK 1 — BENEFITS GRID
+    ════════════════════════════════ */
 .gl-benefits-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -495,9 +436,7 @@
   font-size: 0.9375rem; color: #B8B0CC; line-height: 1.7;
 }
 
-/* ════════════════════════════════
-   BLOCK 2 — SCALABLE SOFTWARE
-   ════════════════════════════════ */
+/* ── BLOCK 2 ── */
 .gl-model-layout {
   display: grid; grid-template-columns: 1fr 1fr;
   gap: 2rem; align-items: start;
@@ -507,7 +446,7 @@
 .gl-model-intro {
   font-family: 'DM Sans', sans-serif;
   font-size: 1rem; color: #B8B0CC; line-height: 1.75;
-  margin-bottom: 1.75rem;
+  margin-bottom: 2rem !important; 
 }
 
 /* STEPS */
@@ -543,11 +482,11 @@
 
 .gl-step-divider {
   width: 1px;
-  background: linear-gradient(180deg, rgba(155,111,204,0.3) 0%, rgba(155,111,204,0.05) 100%);
+  /* MODIFIED: Forced background visible for ALL steps */
+  background: linear-gradient(180deg, rgba(155,111,204,0.3) 0%, rgba(155,111,204,0.05) 100%) !important;
   margin: 4px 0;
   align-self: stretch;
 }
-.gl-step:last-child .gl-step-divider { background: transparent; }
 
 .gl-step-body {
   padding: 0.125rem 0 2rem;
@@ -624,8 +563,8 @@
 }
 
 /* ════════════════════════════════
-   BLOCK 3 — VISION
-   ════════════════════════════════ */
+    BLOCK 3 — VISION
+    ════════════════════════════════ */
 .gl-vision-block {
   display: grid !important;
   grid-template-columns: 1fr 1fr;
@@ -646,20 +585,23 @@
   color: #B8B0CC; line-height: 1.8;
 }
 .gl-vision-quote {
-  border-left: 3px solid #532E6F;
-  padding: 0.125rem 0 0.125rem 1.5rem;
+  padding: 1rem 0 1rem 2rem !important; 
   font-family: 'DM Sans', sans-serif;
-  font-size: clamp(0.9375rem, 1.5vw, 1.0625rem);
-  color: #B8B0CC; line-height: 1.75;
+  font-size: clamp(1rem, 1.5vw, 1.125rem);
+  color: #F5F3FF; line-height: 1.8;
   font-style: italic;
   position: relative;
+  margin-top: 2rem !important;
+  border-left: none !important;
 }
 .gl-vision-quote::before {
   content: '';
-  position: absolute; left: -3px; top: 0; bottom: 0;
-  width: 3px;
+  position: absolute; 
+  left: 0 !important; 
+  top: 0; bottom: 0;
+  width: 4px;
   background: linear-gradient(180deg, #9B6FCC, #532E6F);
-  border-radius: 2px;
+  border-radius: 4px;
 }
 
 /* VISUAL */
