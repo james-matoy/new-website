@@ -1,0 +1,335 @@
+<!--
+  ============================================================
+  SECTION: cta-waitlist.html
+  PURPOSE:  Bottom-of-page CTA / waitlist email capture
+  PASTE:    Copy everything into Elementor HTML widget.
+  COMPONENTS USED:
+    - components/buttons/btn-primary.html → inline
+  CUSTOMIZE:
+    - Change headline, subhead, placeholder text
+    - Update form action URL or replace with your ESP embed
+    - Change success message text
+  NOTE:     Form submits to a POST endpoint. Replace
+            action="#" with your actual form handler URL,
+            or swap the <form> for your email marketing
+            provider's embed code.
+  ============================================================
+-->
+
+<section class="gl-cta" id="waitlist">
+
+  <!-- BACKGROUND GLOW -->
+  <div class="gl-cta-glow"></div>
+
+  <div class="gl-cta-inner">
+
+    <span class="gl-badge">Early Access</span>
+
+    <h2 class="gl-cta-headline">
+      Be among the first<br>
+      to experience it.
+    </h2>
+
+    <p class="gl-cta-subhead">
+      Join 2,400+ builders on the waitlist. Early access members
+      receive founder pricing — locked in for life.
+    </p>
+
+    <!-- EMAIL FORM -->
+    <div class="gl-cta-form-wrapper">
+      <div class="gl-cta-form" id="gl-cta-form">
+        <input type="email" class="gl-cta-input" id="gl-cta-email" placeholder="your@email.com" autocomplete="email" />
+        <button class="gl-cta-submit" id="gl-cta-submit" type="button">
+          <span id="gl-cta-btn-text">Join Waitlist</span>
+          <svg id="gl-cta-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" style="margin-left:8px">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+          <svg id="gl-cta-spinner" width="16" height="16" viewBox="0 0 16 16" fill="none"
+            style="display:none;margin-left:8px;animation:gl-spin 0.8s linear infinite">
+            <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5" stroke-dasharray="24"
+              stroke-dashoffset="8" opacity="0.4" />
+            <path d="M8 2a6 6 0 016 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- SUCCESS STATE -->
+      <div class="gl-cta-success" id="gl-cta-success">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <circle cx="10" cy="10" r="9" stroke="#3DD68C" stroke-width="1.5" />
+          <path d="M6 10l3 3 5-5" stroke="#3DD68C" stroke-width="1.5" stroke-linecap="round" />
+        </svg>
+        <span>You're on the list — we'll be in touch soon.</span>
+      </div>
+    </div>
+
+    <!-- TRUST SIGNALS -->
+    <div class="gl-cta-trust">
+      <span>
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" style="vertical-align:-2px;margin-right:5px">
+          <path d="M7 1.5l1.5 3.5H12L9 7.5l1 3.5L7 9 4 11l1-3.5L2 5h3.5z" stroke="#6E667A" stroke-width="1.2"
+            stroke-linejoin="round" />
+        </svg>
+        No spam, ever
+      </span>
+      <span>
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" style="vertical-align:-2px;margin-right:5px">
+          <rect x="2.5" y="5.5" width="9" height="7" rx="1.5" stroke="#6E667A" stroke-width="1.2" />
+          <path d="M4.5 5.5V4a2.5 2.5 0 015 0v1.5" stroke="#6E667A" stroke-width="1.2" />
+        </svg>
+        Unsubscribe anytime
+      </span>
+      <span>
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" style="vertical-align:-2px;margin-right:5px">
+          <path d="M2.5 4.5l4.5 4.5 4.5-4.5" stroke="#6E667A" stroke-width="1.2" stroke-linecap="round" />
+        </svg>
+        Founder pricing locked in
+      </span>
+    </div>
+
+  </div>
+</section>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap');
+
+  .gl-cta {
+    background: #0A0A0F;
+    padding: clamp(5rem, 10vw, 8rem) clamp(1.5rem, 5vw, 4rem);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .gl-cta::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(155, 111, 204, 0.3), transparent);
+  }
+
+  .gl-cta-glow {
+    position: absolute;
+    pointer-events: none;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 700px;
+    height: 400px;
+    background: radial-gradient(ellipse, rgba(83, 46, 111, 0.35) 0%, transparent 70%);
+    filter: blur(40px);
+  }
+
+  .gl-cta-inner {
+    position: relative;
+    z-index: 2;
+    max-width: 640px;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .gl-badge {
+    display: inline-flex;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: #9B6FCC;
+    background: rgba(83, 46, 111, 0.25);
+    border: 1px solid rgba(155, 111, 204, 0.3);
+    padding: 4px 12px;
+    border-radius: 999px;
+  }
+
+  .gl-cta-headline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 700;
+    color: #F5F3FF;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin: 0;
+  }
+
+  .gl-cta-subhead {
+    font-family: 'DM Sans', sans-serif;
+    font-size: clamp(0.9375rem, 1.8vw, 1.0625rem);
+    color: #B8B0CC;
+    line-height: 1.7;
+    margin: 0;
+    max-width: 480px;
+  }
+
+  /* FORM */
+  .gl-cta-form-wrapper {
+    width: 100%;
+    max-width: 480px;
+  }
+
+  .gl-cta-form {
+    display: flex;
+    gap: 0;
+    background: rgba(28, 24, 40, 0.8);
+    border: 1px solid rgba(155, 111, 204, 0.3);
+    border-radius: 10px;
+    overflow: hidden;
+    backdrop-filter: blur(12px);
+    transition: border-color 250ms, box-shadow 250ms;
+  }
+
+  .gl-cta-form:focus-within {
+    border-color: rgba(155, 111, 204, 0.6);
+    box-shadow: 0 0 0 3px rgba(83, 46, 111, 0.2);
+  }
+
+  .gl-cta-input {
+    flex: 1;
+    background: none;
+    border: none;
+    outline: none;
+    padding: 14px 16px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.9375rem;
+    color: #F5F3FF;
+  }
+
+  .gl-cta-input::placeholder {
+    color: #3A3545;
+  }
+
+  .gl-cta-submit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 22px;
+    background: linear-gradient(135deg, #532E6F, #7B4FA6);
+    color: #F5F3FF;
+    border: none;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    transition: all 250ms;
+    white-space: nowrap;
+    flex-shrink: 0;
+    border-left: 1px solid rgba(155, 111, 204, 0.3);
+  }
+
+  .gl-cta-submit:hover {
+    background: linear-gradient(135deg, #6B3D8F, #8B5FB6);
+  }
+
+  .gl-cta-submit:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+  }
+
+  /* SUCCESS */
+  .gl-cta-success {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px;
+    border-radius: 10px;
+    background: rgba(61, 214, 140, 0.08);
+    border: 1px solid rgba(61, 214, 140, 0.25);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.9375rem;
+    color: #3DD68C;
+  }
+
+  /* TRUST */
+  .gl-cta-trust {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.8125rem;
+    color: #6E667A;
+  }
+
+  @keyframes gl-spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @media (max-width: 480px) {
+    .gl-cta-form {
+      flex-direction: column;
+    }
+
+    .gl-cta-submit {
+      border-left: none;
+      border-top: 1px solid rgba(155, 111, 204, 0.3);
+      padding: 14px;
+    }
+  }
+</style>
+
+<script>
+  (function () {
+    var submitBtn = document.getElementById('gl-cta-submit');
+    var btnText = document.getElementById('gl-cta-btn-text');
+    var arrow = document.getElementById('gl-cta-arrow');
+    var spinner = document.getElementById('gl-cta-spinner');
+    var formEl = document.getElementById('gl-cta-form');
+    var successEl = document.getElementById('gl-cta-success');
+    var emailInput = document.getElementById('gl-cta-email');
+
+    submitBtn.addEventListener('click', function () {
+      var email = emailInput.value.trim();
+      var emailRx = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+      if (!emailRx.test(email)) {
+        emailInput.style.color = '#E05353';
+        emailInput.focus();
+        setTimeout(function () { emailInput.style.color = ''; }, 1500);
+        return;
+      }
+
+      // Loading state
+      submitBtn.disabled = true;
+      arrow.style.display = 'none';
+      spinner.style.display = 'block';
+      btnText.textContent = 'Joining...';
+
+      // Replace this fetch with your actual form submission endpoint
+      setTimeout(function () {
+        formEl.style.display = 'none';
+        successEl.style.display = 'flex';
+      }, 1200);
+
+      /* REAL SUBMISSION — uncomment and set your endpoint:
+      fetch('https://your-endpoint.com/subscribe', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: email })
+      }).then(function() {
+        formEl.style.display = 'none';
+        successEl.style.display = 'flex';
+      }).catch(function() {
+        submitBtn.disabled = false;
+        spinner.style.display = 'none';
+        arrow.style.display = 'block';
+        btnText.textContent = 'Try Again';
+      });
+      */
+    });
+
+    emailInput.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') submitBtn.click();
+    });
+  })();
+</script>

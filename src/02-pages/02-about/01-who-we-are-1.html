@@ -1,0 +1,367 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<section class="gl-who" id="who-we-are">
+
+  <div class="gl-who-glow gl-who-glow--left"></div>
+  <div class="gl-who-glow gl-who-glow--right"></div>
+
+  <div class="gl-who-inner">
+
+    <div class="gl-who-left">
+      <div class="gl-who-label-row">
+        <span class="gl-who-badge">Who We Are</span>
+        <div class="gl-who-line"></div>
+      </div>
+      <h2 class="gl-who-headline">
+        Building the Operating<br>
+        <em>Layer for AI-Driven</em><br>
+        <span class="gl-who-accent">Modern Businesses</span>
+      </h2>
+      <div class="gl-who-divider"></div>
+      <p class="gl-who-body">
+        Artificial intelligence is transforming how modern businesses operate, but most organizations still rely on fragmented tools, manual workflows, and disconnected data.
+      </p>
+      <p class="gl-who-body">
+        Genius Labs AI is building a new generation of AI-powered SaaS platforms designed to automate operations, organize business intelligence, and enable companies to operate with the efficiency of technology-driven organizations.
+      </p>
+      <div class="gl-who-location">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+          <path d="M7 1.5C5.07 1.5 3.5 3.07 3.5 5C3.5 7.75 7 12.5 7 12.5C7 12.5 10.5 7.75 10.5 5C10.5 3.07 8.93 1.5 7 1.5Z" stroke="#9B6FCC" stroke-width="1.1"/>
+          <circle cx="7" cy="5" r="1.2" fill="#9B6FCC"/>
+        </svg>
+        Burlington, ON · Canada
+      </div>
+    </div>
+
+    <div class="gl-who-right">
+
+      <div class="gl-who-card gl-who-card--primary">
+        <div class="gl-who-card-inner">
+          <div class="gl-who-card-eyebrow">Our Positioning</div>
+          <p class="gl-who-card-text">
+            Most organizations still rely on fragmented tools, manual workflows, and disconnected data. We change that — by turning fragmentation into structure, and manual work into automated intelligence.
+          </p>
+          <div class="gl-who-card-rule"></div>
+          <div class="gl-who-card-quote">
+            <svg width="18" height="14" viewBox="0 0 18 14" fill="none">
+              <path d="M0 14V8.4C0 3.64 2.8 1.12 8.4 0L9.24 1.68C7 2.24 5.36 3.04 4.32 4.08C3.32 5.08 2.84 6.36 2.88 7.92H5.76V14H0ZM9.24 14V8.4C9.24 3.64 12.04 1.12 17.64 0L18.48 1.68C16.24 2.24 14.6 3.04 13.56 4.08C12.56 5.08 12.08 6.36 12.12 7.92H15V14H9.24Z" fill="rgba(155,111,204,0.35)"/>
+            </svg>
+            <span>AI should remove operational friction and allow businesses to focus on growth.</span>
+          </div>
+        </div>
+        <div class="gl-who-card-glow"></div>
+        <div class="gl-who-card-border-top"></div>
+      </div>
+
+      <div class="gl-who-stats">
+        <div class="gl-who-stat">
+          <span class="gl-who-stat-value">Product-First</span>
+          <span class="gl-who-stat-label">Business Model</span>
+        </div>
+        <div class="gl-who-stat-divider"></div>
+        <div class="gl-who-stat">
+          <span class="gl-who-stat-value">SMB-Focused</span>
+          <span class="gl-who-stat-label">Target Market</span>
+        </div>
+        <div class="gl-who-stat-divider"></div>
+        <div class="gl-who-stat">
+          <span class="gl-who-stat-value">SaaS-Native</span>
+          <span class="gl-who-stat-label">Delivery Model</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<style>
+/* ── RESET ── */
+.gl-who *, .gl-who *::before, .gl-who *::after { box-sizing: border-box; }
+.gl-who h2, .gl-who p, .gl-who span, .gl-who em { margin: 0; padding: 0; }
+
+/* ── SECTION ── */
+.gl-who {
+  background: #0A0A0F;
+  padding: clamp(5rem, 10vw, 8rem) clamp(1.5rem, 5vw, 4rem);
+  position: relative;
+  overflow: hidden;
+}
+.gl-who::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 50%; transform: translateX(-50%);
+  width: 80%; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(155,111,204,0.3), transparent);
+}
+.gl-who::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 50%; transform: translateX(-50%);
+  width: 50%; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(155,111,204,0.12), transparent);
+}
+
+/* ── GLOWS ── */
+.gl-who-glow {
+  position: absolute;
+  pointer-events: none;
+  filter: blur(80px);
+}
+.gl-who-glow--left {
+  top: 10%; left: 0%;
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(83,46,111,0.25) 0%, transparent 70%);
+}
+.gl-who-glow--right {
+  bottom: 0%; right: -5%;
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, rgba(155,111,204,0.15) 0%, transparent 70%);
+}
+
+/* ── INNER ── */
+.gl-who-inner {
+  position: relative; z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+@media (max-width: 860px) {
+  .gl-who-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+}
+
+/* ── LEFT ── */
+.gl-who-left {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  opacity: 0;
+  transform: translateY(24px);
+  animation: gl-up 0.7s cubic-bezier(0.4,0,0.2,1) 0.1s forwards;
+}
+
+.gl-who-label-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.gl-who-badge {
+  display: inline-flex !important; 
+  align-items: center !important;
+  justify-content: center !important;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.6875rem; 
+  font-weight: 600;
+  letter-spacing: 0.09em; 
+  text-transform: uppercase;
+  color: #9B6FCC;
+  background: rgba(83,46,111,0.25);
+  border: 1px solid rgba(155,111,204,0.3);
+  padding: 7px 9px !important; 
+  border-radius: 4px; /* Decreased radius corner to 4px */
+  line-height: 1;
+  width: fit-content;
+}
+
+.gl-who-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(155,111,204,0.25), transparent);
+}
+
+.gl-who-headline {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2.25rem, 4.5vw, 3.5rem);
+  font-weight: 700;
+  color: #F5F3FF;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+}
+.gl-who-headline em {
+  font-style: italic;
+  font-weight: 400;
+  color: rgba(245,243,255,0.65);
+}
+.gl-who-accent {
+  background: linear-gradient(135deg, #9B6FCC 0%, #F5F3FF 65%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gl-who-divider {
+  width: 48px; height: 1.5px;
+  background: linear-gradient(90deg, #9B6FCC, rgba(155,111,204,0.2));
+  border-radius: 2px;
+}
+
+.gl-who-body {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9375rem;
+  color: rgba(245,243,255,0.75);
+  line-height: 1.8;
+  max-width: 480px;
+}
+
+.gl-who-location {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: #9B6FCC;
+  letter-spacing: 0.03em;
+}
+
+/* ── RIGHT ── */
+.gl-who-right {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  opacity: 0;
+  transform: translateY(24px);
+  animation: gl-up 0.7s cubic-bezier(0.4,0,0.2,1) 0.25s forwards;
+}
+
+/* ── PRIMARY CARD ── */
+.gl-who-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  padding: 2.5rem;
+}
+.gl-who-card--primary {
+  background: linear-gradient(145deg, #532E6F 0%, #3D1F55 60%, #2A1540 100%);
+  border: 1px solid rgba(155,111,204,0.4);
+  box-shadow: 0 0 60px rgba(83,46,111,0.35), inset 0 1px 0 rgba(255,255,255,0.08);
+}
+
+.gl-who-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.gl-who-card-border-top {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(155,111,204,0.5), transparent);
+}
+
+.gl-who-card-glow {
+  position: absolute;
+  top: -60px; right: -40px;
+  width: 200px; height: 200px;
+  background: radial-gradient(circle, rgba(155,111,204,0.2) 0%, transparent 65%);
+  filter: blur(30px);
+  pointer-events: none;
+}
+
+.gl-who-card-inner {
+  position: relative; z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.gl-who-card-eyebrow {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.375rem;
+  font-weight: 600;
+  color: #F5F3FF;
+}
+
+.gl-who-card-text {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9375rem;
+  color: rgba(245,243,255,0.75);
+  line-height: 1.75;
+}
+
+.gl-who-card-rule {
+  width: 40px; height: 1.5px;
+  background: rgba(245,243,255,0.3);
+  border-radius: 2px;
+}
+
+.gl-who-card-quote {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+.gl-who-card-quote span {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.125rem;
+  font-weight: 600;
+  font-style: italic;
+  color: rgba(245,243,255,0.85);
+  line-height: 1.5;
+}
+
+/* ── STATS ROW ── */
+.gl-who-stats {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(24px) saturate(160%);
+  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-top-color: rgba(155, 111, 204, 0.3);
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  gap: 0;
+}
+
+.gl-who-stat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  align-items: center;
+  text-align: center;
+}
+
+.gl-who-stat-value {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #F5F3FF;
+  letter-spacing: -0.01em;
+}
+
+.gl-who-stat-label {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.6875rem;
+  font-weight: 400;
+  color: #9B6FCC;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.gl-who-stat-divider {
+  width: 1px;
+  height: 36px;
+  background: rgba(155,111,204,0.15);
+  flex-shrink: 0;
+}
+
+/* ── ANIMATION ── */
+@keyframes gl-up {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 480px) {
+  .gl-who-stats { flex-direction: column; gap: 1rem; padding: 1.5rem; }
+  .gl-who-stat-divider { width: 40px; height: 1px; }
+}
+</style>
