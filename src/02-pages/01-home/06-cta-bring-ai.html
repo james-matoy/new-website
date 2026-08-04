@@ -36,27 +36,27 @@
                 <span class="gl-text-accent">Your Operations</span>
             </h2>
             <p class="gl-bring-subhead">
-                Ready to transform your business with intelligent automation? Explore our
-                AI platforms or connect with our team to find the right solution for your operations.
+                Ready to automate intake, claims, reconciliation, or compliance
+                reporting? Explore our services or connect with our team to find
+                the right starting point for your operations.
             </p>
 
             <!-- CTA BUTTONS -->
             <div class="gl-bring-cta">
-                <a href="#platforms" class="gl-btn-primary">
-                    Explore Our AI Platforms
+                <a href="services.html" class="gl-btn-primary">
+                    Explore Our Services
                     <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
                         style="margin-left:8px;transition:transform 250ms">
                         <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
                     </svg>
                 </a>
-                <a href="mailto:james.matoy@agentgenius.ai?subject=Question%20about%20Genius%20Labs%20AI"
-                    id="gl-email-btn" class="gl-btn-ghost">
+                <a href="contact.html" id="gl-email-btn" class="gl-btn-ghost">
                     <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 256 256"
                         fill="currentColor" style="margin-right:7px;flex-shrink:0">
                         <path
                             d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48Zm-96,85.15L52.57,64H203.43ZM98.71,128,40,181.81V74.19Zm11.84,10.85,12,11.05a8,8,0,0,0,10.82,0l12-11.05,58,53.15H52.57ZM157.29,128,216,74.19V181.81Z" />
                     </svg>
-                    Have questions? Email us
+                    Contact Our Team
                 </a>
             </div>
         </div>
@@ -71,8 +71,8 @@
                 <div class="gl-stat-number">
                     <span class="gl-stat-value" data-target="100" data-suffix="%">0%</span>
                 </div>
-                <div class="gl-stat-label">Product-First</div>
-                <p class="gl-stat-desc">Every solution built as scalable software, not one-off consulting.</p>
+                <div class="gl-stat-label">Audit-Traceable</div>
+                <p class="gl-stat-desc">Every automated step logged and ready for review.</p>
             </div>
 
             <div class="gl-stat-divider"></div>
@@ -81,8 +81,8 @@
                 <div class="gl-stat-number">
                     <span class="gl-stat-value" data-target="3" data-suffix="">0</span>
                 </div>
-                <div class="gl-stat-label">Delivery Models</div>
-                <p class="gl-stat-desc">SaaS subscriptions, onboarding services, and ongoing enhancements.</p>
+                <div class="gl-stat-label">Engagement Phases</div>
+                <p class="gl-stat-desc">Discovery, implementation, and ongoing monitoring.</p>
             </div>
 
             <div class="gl-stat-divider"></div>
@@ -91,8 +91,8 @@
                 <div class="gl-stat-number">
                     <span class="gl-stat-value" data-target="4" data-suffix="">0</span>
                 </div>
-                <div class="gl-stat-label">Core Platform Areas</div>
-                <p class="gl-stat-desc">Workflow, BI, Operational AI, and Vertical SaaS solutions.</p>
+                <div class="gl-stat-label">Core Workflow Areas</div>
+                <p class="gl-stat-desc">Intake, claims, reconciliation, and compliance reporting.</p>
             </div>
 
         </div>
@@ -189,7 +189,7 @@
     }
 
     .gl-text-accent {
-        background: linear-gradient(135deg, #9B6FCC 0%, #F5F3FF 60%);
+        background: linear-gradient(135deg, #B892FF 0%, #F5F3FF 60%);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         background-clip: text;
@@ -217,7 +217,7 @@
         align-items: center;
         justify-content: center;
         padding: 15px 28px;
-        background: linear-gradient(135deg, #532E6F 0%, #7B4FA6 100%);
+        background: linear-gradient(135deg, #532E6F 0%, #5E3A82 100%);
         color: #F5F3FF;
         font-family: 'DM Sans', sans-serif;
         font-size: 0.9375rem;
@@ -286,7 +286,7 @@
         gap: 7px;
         padding: 12px 20px;
         background: transparent;
-        color: #6E667A;
+        color: #B0A9C0;
         font-family: 'DM Sans', sans-serif;
         font-size: 0.875rem;
         font-weight: 500;
@@ -359,7 +359,7 @@
         font-family: 'Cormorant Garamond', Georgia, serif;
         font-size: clamp(3.5rem, 7vw, 5.5rem);
         font-weight: 700;
-        background: linear-gradient(135deg, #F5F3FF 30%, #9B6FCC 100%);
+        background: linear-gradient(135deg, #F5F3FF 30%, #B892FF 100%);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         background-clip: text;
@@ -380,7 +380,7 @@
     .gl-stat-desc {
         font-family: 'DM Sans', sans-serif;
         font-size: 0.875rem;
-        color: #6E667A;
+        color: #B0A9C0;
         line-height: 1.65;
         max-width: 240px;
     }
@@ -432,15 +432,4 @@
         checkVisible(); /* run on load in case already visible */
     })();
 
-    /* Smart email link — Gmail compose on desktop, mailto on mobile */
-    (function () {
-        var btn = document.getElementById('gl-email-btn');
-        if (!btn) return;
-        var isMobile = /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
-        if (!isMobile) {
-            btn.href = 'https://mail.google.com/mail/?view=cm&to=james.matoy@agentgenius.ai&su=Question%20about%20Genius%20Labs%20AI';
-            btn.target = '_blank';
-            btn.rel = 'noopener';
-        }
-    })();
 </script>

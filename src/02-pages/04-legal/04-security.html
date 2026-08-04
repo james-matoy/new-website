@@ -1,17 +1,16 @@
 <!--
   ============================================================
   PAGE:  security.html
-  PASTE: Elementor HTML widget — full-width container
   ============================================================
 -->
 
-<!-- Back to Waitlist sticky bar -->
+<!-- Back to Home sticky bar -->
 <div class="gl-back-bar">
-    <a href="https://geniuslabsai.io/waitlist/" class="gl-back-bar-link">
+    <a href="index.html" class="gl-back-bar-link">
         <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
             <path d="M9 2L4 7l5 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
         </svg>
-        Back to Waitlist
+        Back to Home
     </a>
 </div>
 
@@ -26,20 +25,21 @@
         <div class="gl-legal-hero-inner">
             <div class="gl-legal-tag">Security</div>
             <h1 class="gl-legal-title">Security</h1>
-            <p class="gl-legal-meta">Last updated: March 2026 · Genius Labs AI Inc.</p>
+            <p class="gl-legal-meta">Last updated: March 2026 · Veyra</p>
         </div>
     </div>
 
     <div class="gl-legal-body">
 
         <h2>Our Commitment</h2>
-        <p>At Genius Labs AI, security is foundational — not an add-on. We are committed to protecting the integrity,
-            confidentiality, and availability of your business data in accordance with Canadian federal law
-            (<strong>PIPEDA</strong>), the <strong>Ontario Consumer Protection Act, 2002</strong>, and where applicable,
-            the <strong>EU General Data Protection Regulation (GDPR Article 32)</strong>.</p>
-        <p><strong>Pre-launch transparency:</strong> Genius Labs AI is currently in pre-launch. The security controls
-            described in this document represent our design principles and the standards we are building toward. We will
-            update this page as controls are verified and deployed in our production environment.</p>
+        <p>At Veyra, security is foundational — not an add-on. We are committed to protecting the integrity,
+            confidentiality, and availability of your business data in accordance with Philippine law
+            (<strong>Data Privacy Act of 2012 (RA 10173)</strong>), the <strong>Cybercrime Prevention Act of 2012 (RA
+                10175)</strong>, and where applicable, the <strong>EU General Data Protection Regulation (GDPR Article
+                32)</strong>.</p>
+        <p><strong>Transparency:</strong> The security controls described in this document represent our design
+            principles and the standards we are building toward. We will update this page as controls are verified and
+            deployed in our production environment.</p>
 
         <div class="gl-sec-grid">
             <div class="gl-sec-card">
@@ -88,12 +88,27 @@
             </div>
         </div>
 
+        <h2>Compliance-Aware Design</h2>
+        <p>Veyra is architected for compliance-heavy environments. We do not claim certifications we have not obtained.
+            Instead, we build with the following practices:</p>
+        <ul>
+            <li><strong>HIPAA-aware data handling practices</strong> — workflows involving protected health information
+                are designed around minimum necessary access, audit logging, and business associate agreement (BAA)
+                readiness</li>
+            <li><strong>SOC 2-aligned controls</strong> — our security program is designed around the Trust Services
+                Criteria (security, availability, processing integrity, confidentiality, privacy)</li>
+            <li><strong>PCI-aware data flows</strong> — payment and cardholder data handling follows industry-standard
+                segmentation and minimization practices</li>
+            <li><strong>Human-in-the-loop review</strong> — automated decisions that could affect patients or financial
+                records include a human review step by default</li>
+        </ul>
+
         <h2>Data Residency</h2>
-        <p>Customer data is stored and processed in Canada. We do not transfer your data outside of Canada without your
-            knowledge except where required by law or where sub-processors are located in jurisdictions deemed adequate
-            by the relevant privacy authority.</p>
-        <p>For customers in the European Economic Area, Canada is recognized by the European Commission as providing
-            adequate protection for personal data under GDPR Article 45. We will always inform you of any material
+        <p>Customer data is stored and processed in the Philippines. We do not transfer your data outside of the
+            Philippines without your knowledge except where required by law or where sub-processors are located in
+            jurisdictions deemed adequate by the relevant privacy authority.</p>
+        <p>Cross-border transfers of personal data are conducted under appropriate safeguards in accordance with the
+            Data Privacy Act of 2012 (RA 10173) and NPC regulations. We will always inform you of any material
             changes to data residency.</p>
 
         <h2>Security Frameworks and Standards</h2>
@@ -135,17 +150,17 @@
         </ul>
 
         <h2>Third-Party and Subprocessor Security</h2>
-        <p>We work with third-party service providers (subprocessors) to operate our platform — including cloud
+        <p>We work with third-party service providers (subprocessors) to operate our services — including cloud
             infrastructure, analytics, and communication tools. All subprocessors are required to:</p>
         <ul>
             <li>Maintain security standards equivalent to or exceeding our own</li>
-            <li>Sign data processing agreements (DPAs) that bind them to PIPEDA and, where applicable, GDPR obligations
-            </li>
+            <li>Sign data processing agreements (DPAs) that bind them to RA 10173 and, where applicable, GDPR
+                obligations</li>
             <li>Restrict use of your data to the purposes we specify</li>
             <li>Notify us immediately of any security incident involving your data</li>
         </ul>
         <p>A list of active subprocessors is available upon request at <a
-                href="mailto:security@geniuslabsai.io">security@geniuslabsai.io</a>.</p>
+                href="mailto:security@veyra.ai">security@veyra.ai</a>.</p>
 
         <h2>Data Isolation</h2>
         <p>Customer data is logically isolated at the application layer. No customer can access another customer's data.
@@ -156,14 +171,11 @@
         <p>In the event of a security incident involving personal data, we comply with breach notification requirements
             across all relevant jurisdictions:</p>
         <ul>
-            <li><strong>🇨🇦 Canada — PIPEDA (SOR/2018-64):</strong> We will notify the Office of the Privacy
-                Commissioner of Canada (OPC) and affected individuals as soon as feasible after determining a breach
-                poses a real risk of significant harm. We maintain an internal breach log for a minimum of 24 months as
-                required by the Breach of Security Safeguards Regulations.</li>
             <li><strong>🇵🇭 Philippines — NPC Circular 16-03:</strong> We will notify the National Privacy Commission
                 (NPC) and affected Philippine individuals within <strong>72 hours</strong> of becoming aware of a
                 personal data breach, as required under NPC Circular 16-03. The notification will include the nature of
-                the breach, personal data involved, and remediation steps.</li>
+                the breach, personal data involved, and remediation steps. We maintain an internal breach log for a
+                minimum of 24 months as required by NPC regulations.</li>
             <li><strong>🇺🇸 United States — State Breach Notification Laws:</strong> We comply with applicable US state
                 breach notification laws. California residents will be notified within <strong>72 hours</strong> as
                 required under the CCPA (Section 1798.150) for breaches involving unencrypted personal information.
@@ -187,7 +199,7 @@
             ask that you report it to us privately before public disclosure. This allows us to investigate and remediate
             the issue without putting users at risk.</p>
         <ul>
-            <li>Email: <a href="mailto:security@geniuslabsai.io">security@geniuslabsai.io</a></li>
+            <li>Email: <a href="mailto:security@veyra.ai">security@veyra.ai</a></li>
             <li>We will acknowledge your report within 48 business hours</li>
             <li>We will keep you informed of investigation progress and expected remediation timeline</li>
             <li>We will not pursue legal action against researchers who act in good faith under this policy</li>
@@ -205,26 +217,26 @@
         <h2>Your Responsibilities</h2>
         <p>Security is a shared responsibility. To protect your account and data, we recommend:</p>
         <ul>
-            <li>Using a strong, unique password for your Genius Labs AI account</li>
+            <li>Using a strong, unique password for your Veyra account</li>
             <li>Enabling multi-factor authentication (MFA) when available</li>
             <li>Not sharing account credentials with unauthorized individuals</li>
             <li>Reporting any suspicious activity to <a
-                    href="mailto:security@geniuslabsai.io">security@geniuslabsai.io</a> immediately</li>
+                    href="mailto:security@veyra.ai">security@veyra.ai</a> immediately</li>
         </ul>
 
         <h2>Contact</h2>
         <p>
             Security inquiries and vulnerability reports: <a
-                href="mailto:security@geniuslabsai.io">security@geniuslabsai.io</a><br>
-            Privacy and data requests: <a href="mailto:privacy@geniuslabsai.io">privacy@geniuslabsai.io</a><br>
-            Legal: <a href="mailto:legal@geniuslabsai.io">legal@geniuslabsai.io</a><br>
-            <strong>Genius Labs AI Inc.</strong> · Burlington, Ontario, Canada
+                href="mailto:security@veyra.ai">security@veyra.ai</a><br>
+            Privacy and data requests: <a href="mailto:privacy@veyra.ai">privacy@veyra.ai</a><br>
+            Legal: <a href="mailto:legal@veyra.ai">legal@veyra.ai</a><br>
+            <strong>Veyra</strong> · Davao City, Philippines
         </p>
 
     </div>
 
     <div class="gl-legal-footer">
-        © <span class="gl-legal-year"></span> Genius Labs AI Inc. All rights reserved. · Burlington, ON, Canada
+        © <span class="gl-legal-year"></span> Veyra. All rights reserved. · Davao City, Philippines
     </div>
 
 </div>
@@ -261,13 +273,13 @@
         font-family: 'DM Sans', sans-serif;
         font-size: 0.875rem;
         font-weight: 500;
-        color: #6E667A;
+        color: #B0A9C0;
         text-decoration: none;
         transition: color 200ms;
     }
 
     .gl-back-bar-link:hover {
-        color: #9B6FCC;
+        color: #B892FF;
     }
 
     .gl-legal-wrap {
@@ -297,7 +309,7 @@
         font-weight: 600;
         letter-spacing: 0.09em;
         text-transform: uppercase;
-        color: #9B6FCC;
+        color: #B892FF;
         background: rgba(83, 46, 111, 0.25);
         border: 1px solid rgba(155, 111, 204, 0.3);
         padding: 4px 12px;
@@ -317,7 +329,7 @@
 
     .gl-legal-meta {
         font-size: 0.875rem;
-        color: #3A3545;
+        color: #B0A9C0;
     }
 
     .gl-legal-body {
@@ -372,7 +384,7 @@
     }
 
     .gl-legal-body a {
-        color: #9B6FCC;
+        color: #B892FF;
         text-decoration: none;
     }
 
@@ -427,7 +439,7 @@
 
     .gl-sec-card-desc {
         font-size: 0.875rem;
-        color: #6E667A;
+        color: #B0A9C0;
         line-height: 1.6;
     }
 
@@ -436,7 +448,7 @@
         padding: 1.5rem clamp(1.5rem, 5vw, 4rem) 2.5rem;
         text-align: center;
         font-size: 0.8125rem;
-        color: #3A3545;
+        color: #B0A9C0;
     }
 </style>
 

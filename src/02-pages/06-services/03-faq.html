@@ -29,84 +29,89 @@
 
       <div class="gl-faq-item open">
         <button class="gl-faq-question">
-          <span>What is Genius Labs and who is it for?</span>
+          <span>What is Veyra and who is it for?</span>
           <span class="gl-faq-icon"></span>
         </button>
         <div class="gl-faq-answer">
           <div class="gl-faq-answer-inner">
-            Genius Labs is an AI-powered productivity platform for teams who build things.
-            Whether you're a startup, an agency, or an in-house product team, if your
-            work involves creating, shipping, and iterating — we built this for you.
+            Veyra builds AI automation for financial services and healthcare
+            operations. Whether you run a clinic, an accounting practice, or an
+            operations team in a regulated environment — if your work involves
+            intake, claims, reconciliation, or compliance reporting, we built this for you.
           </div>
         </div>
       </div>
 
       <div class="gl-faq-item">
         <button class="gl-faq-question">
-          <span>When will the product officially launch?</span>
+          <span>How do you handle data residency?</span>
           <span class="gl-faq-icon"></span>
         </button>
         <div class="gl-faq-answer">
           <div class="gl-faq-answer-inner">
-            We're currently in a closed early access phase. Waitlist members will be
-            onboarded in order of sign-up, starting Q3 2025. Join the waitlist to
-            secure your spot and get early-bird pricing locked in.
+            Customer data is stored and processed in the Philippines. We do not
+            transfer your data outside of the Philippines without your knowledge,
+            except where required by law or where sub-processors are located in
+            jurisdictions deemed adequate by the relevant privacy authority.
           </div>
         </div>
       </div>
 
       <div class="gl-faq-item">
         <button class="gl-faq-question">
-          <span>Is my data secure?</span>
+          <span>Who can access my data?</span>
           <span class="gl-faq-icon"></span>
         </button>
         <div class="gl-faq-answer">
           <div class="gl-faq-answer-inner">
-            Yes. We are SOC 2 Type II compliant and all data is encrypted at rest
-            and in transit. We do not use your content to train AI models without
-            explicit consent. Your data is yours — we are the tool, not the product.
+            Role-based access controls and multi-factor authentication ensure only
+            authorized users can access your data. Our engineering team operates
+            on a need-to-know basis, and all internal access to production data
+            is logged and auditable.
           </div>
         </div>
       </div>
 
       <div class="gl-faq-item">
         <button class="gl-faq-question">
-          <span>Can I cancel my subscription at any time?</span>
+          <span>Is AI making decisions without human review?</span>
           <span class="gl-faq-icon"></span>
         </button>
         <div class="gl-faq-answer">
           <div class="gl-faq-answer-inner">
-            Absolutely. Month-to-month plans cancel with no penalty. Annual plans
-            are non-refundable after 14 days, but you'll retain access for the
-            full period paid. No dark patterns, no hidden fees.
+            No. Automated decisions that could affect patients or financial
+            records include a human-in-the-loop review step by default.
+            Nothing ships without approval.
           </div>
         </div>
       </div>
 
       <div class="gl-faq-item">
         <button class="gl-faq-question">
-          <span>Do you offer discounts for startups or non-profits?</span>
+          <span>Are you HIPAA or SOC 2 certified?</span>
           <span class="gl-faq-icon"></span>
         </button>
         <div class="gl-faq-answer">
           <div class="gl-faq-answer-inner">
-            Yes. We have a startup program for companies under 2 years old with
-            less than $1M in funding, and a non-profit program with 50% off all
-            plans. Reach out to our team with proof of status to apply.
+            We do not claim certifications we have not obtained. We build with
+            HIPAA-aware data handling practices, SOC 2-aligned controls, and
+            compliance-aware design — and we will update this page as formal
+            certifications are completed.
           </div>
         </div>
       </div>
 
       <div class="gl-faq-item">
         <button class="gl-faq-question">
-          <span>What integrations are supported?</span>
+          <span>What systems do you integrate with?</span>
           <span class="gl-faq-icon"></span>
         </button>
         <div class="gl-faq-answer">
           <div class="gl-faq-answer-inner">
-            At launch: Slack, Notion, GitHub, Google Workspace, and Zapier.
-            Our REST API gives you full programmatic control. Enterprise plans
-            include custom integration support.
+            We connect to EHR systems, QuickBooks, Xero, claims clearinghouses,
+            practice management software, and common productivity tools. A REST
+            API gives you programmatic control, and custom integrations are
+            available on the Compliance tier.
           </div>
         </div>
       </div>
@@ -142,9 +147,9 @@
 
 /* HEADER */
 .gl-faq-header { display: flex; flex-direction: column; gap: 1.25rem; position: sticky; top: 100px; }
-.gl-badge { display: inline-flex; font-family: 'DM Sans', sans-serif; font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; color: #9B6FCC; background: rgba(83,46,111,0.25); border: 1px solid rgba(155,111,204,0.3); padding: 4px 12px; border-radius: 999px; width: fit-content; }
+.gl-badge { display: inline-flex; font-family: 'DM Sans', sans-serif; font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; color: #B892FF; background: rgba(83,46,111,0.25); border: 1px solid rgba(155,111,204,0.3); padding: 4px 12px; border-radius: 999px; width: fit-content; }
 .gl-section-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem,3.5vw,3rem); font-weight: 700; color: #F5F3FF; line-height: 1.1; letter-spacing: -0.02em; margin: 0; }
-.gl-text-accent { background: linear-gradient(135deg, #9B6FCC 0%, #F5F3FF 70%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.gl-text-accent { background: linear-gradient(135deg, #B892FF 0%, #F5F3FF 70%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
 
 /* ACCORDION */
 .gl-faq-list { display: flex; flex-direction: column; gap: 0; }
@@ -186,7 +191,7 @@
 .gl-faq-answer-inner {
   padding-bottom: 1.375rem;
   font-family: 'DM Sans', sans-serif;
-  font-size: 0.9375rem; color: #6E667A; line-height: 1.75;
+  font-size: 0.9375rem; color: #B0A9C0; line-height: 1.75;
 }
 </style>
 

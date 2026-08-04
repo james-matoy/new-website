@@ -1,0 +1,26 @@
+<!-- ======================= 404 ======================= -->
+<section class="gl-404" id="not-found">
+  <div class="gl-404-glow"></div>
+  <div class="gl-404-inner">
+    <span class="gl-badge">404</span>
+    <h1 class="gl-404-headline">Page Not Found</h1>
+    <p class="gl-404-subhead">
+      The page you're looking for doesn't exist or has moved.
+      Let's get you back on track.
+    </p>
+    <a href="index.html" class="gl-404-cta">Back to Home</a>
+  </div>
+</section>
+
+<style>
+.gl-404 *, .gl-404 *::before, .gl-404 *::after { box-sizing: border-box; }
+.gl-404 h1, .gl-404 p { margin: 0; padding: 0; }
+.gl-404 { background: #0A0A0F; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: clamp(6rem, 12vw, 9rem) clamp(1.5rem, 5vw, 4rem); position: relative; overflow: hidden; }
+.gl-404-glow { position: absolute; top: 30%; left: 50%; transform: translateX(-50%); width: 700px; height: 500px; background: radial-gradient(ellipse, rgba(83,46,111,0.25) 0%, transparent 70%); filter: blur(60px); pointer-events: none; }
+.gl-404-inner { position: relative; z-index: 2; max-width: 640px; margin: 0 auto; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 1.5rem; }
+.gl-badge { display: inline-flex; align-items: center; font-family: 'DM Sans', sans-serif; font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase; color: #B892FF; background: rgba(83,46,111,0.25); border: 1px solid rgba(155,111,204,0.3); padding: 7px 9px; border-radius: 4px; line-height: 1; width: fit-content; }
+.gl-404-headline { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(2.5rem, 5.5vw, 4.5rem); font-weight: 700; color: #F5F3FF; line-height: 1.05; letter-spacing: -0.025em; }
+.gl-404-subhead { font-family: 'DM Sans', sans-serif; font-size: clamp(0.9375rem, 1.8vw, 1.0625rem); color: #B8B0CC; line-height: 1.75; max-width: 480px; }
+.gl-404-cta { display: inline-flex; align-items: center; justify-content: center; padding: 12px 28px; background: linear-gradient(135deg, #532E6F 0%, #5E3A82 100%); color: #F5F3FF; font-family: 'DM Sans', sans-serif; font-size: 0.9375rem; font-weight: 600; text-decoration: none; border-radius: 8px; border: 1px solid rgba(155,111,204,0.4); transition: all 250ms cubic-bezier(0.4,0,0.2,1); }
+.gl-404-cta:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(83,46,111,0.5); }
+</style>
