@@ -10,4 +10,6 @@ node_modules/
 # Logs
 *.log
 npm-debug.log*
-x
+
+# Unused assets
+assets/img/hero-bg.jpg
