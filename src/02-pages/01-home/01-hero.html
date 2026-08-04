@@ -4,9 +4,7 @@
 <section class="gl-hero" id="hero">
 
   <div class="gl-hero-bg" aria-hidden="true">
-    <video class="gl-hero-bg-video" autoplay muted loop playsinline poster="assets/img/hero-bg.jpg">
-      <source src="assets/vid/glass-fluid.mp4" type="video/mp4">
-    </video>
+    <iframe class="gl-hero-bg-video" src="https://www.youtube.com/embed/Iyt80cp7KCg?autoplay=1&mute=1&loop=1&playlist=Iyt80cp7KCg&controls=0&showinfo=0&rel=0&modestbranding=1&iv_load_policy=3&disablekb=1" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
     <div class="gl-hero-bg-gradient"></div>
     <div class="gl-hero-grid"></div>
 
@@ -73,13 +71,17 @@
 
 .gl-hero-bg-video {
   position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+  top: 50%;
+  left: 50%;
+  width: 100vw;
+  height: 56.25vw; /* 16:9 aspect ratio */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 16:9 aspect ratio */
+  transform: translate(-50%, -50%);
   opacity: 0.55;
   filter: saturate(0.7) brightness(0.75);
   pointer-events: none;
+  border: none;
 }
 
 .gl-hero-bg-gradient {
