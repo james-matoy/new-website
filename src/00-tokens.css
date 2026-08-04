@@ -10,7 +10,7 @@
 :root {
   /* --- COLOR PALETTE --- */
   --color-brand-primary:    #532E6F;   /* Deep royal purple */
-  --color-brand-light:      #7B4FA6;   /* Elevated purple */
+  --color-brand-light:      #5E3A82;   /* Elevated purple */
   --color-brand-dark:       #321B45;   /* Deep shadow purple */
   --color-brand-glow:       #9B6FCC;   /* Accent / glow */
 
@@ -21,7 +21,7 @@
 
   --color-text-primary:     #F5F3FF;   /* Near-white */
   --color-text-secondary:   #B8B0CC;   /* Muted text */
-  --color-text-muted:       #6E667A;   /* Disabled / footnote */
+  --color-text-muted:       #B0A9C0;   /* Disabled / footnote */
   --color-text-inverse:     #0A0A0F;   /* Text on light bg */
 
   --color-border-subtle:    rgba(155,111,204,0.18);
@@ -35,7 +35,7 @@
   --gradient-brand:         linear-gradient(135deg, #532E6F 0%, #321B45 100%);
   --gradient-glow:          radial-gradient(ellipse at 50% 0%, rgba(83,46,111,0.6) 0%, transparent 70%);
   --gradient-card:          linear-gradient(145deg, #1C1828 0%, #13111A 100%);
-  --gradient-text:          linear-gradient(135deg, #F5F3FF 0%, #9B6FCC 100%);
+  --gradient-text:          linear-gradient(135deg, #F5F3FF 0%, #B892FF 100%);
 
   /* --- TYPOGRAPHY --- */
   --font-display:           'Cormorant Garamond', Georgia, serif;

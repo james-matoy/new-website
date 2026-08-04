@@ -1,0 +1,73 @@
+<footer class="gl-footer" id="footer">
+  <div class="gl-footer-rule"></div>
+  <div class="gl-footer-inner">
+    <div class="gl-footer-brand">
+      <a href="__HOME__" class="gl-footer-logo">
+        <div class="gl-footer-logo-wrap">
+          <img src="__ASSETS__assets/img/veyra-logo.svg" alt="Veyra" class="gl-footer-logo-img" width="36" height="36">
+        </div>
+        <span class="gl-footer-logo-name">Veyra</span>
+      </a>
+      <p class="gl-footer-tagline">
+        AI automation for financial services and healthcare operations.
+        Davao City-based. Built for regulated environments.
+      </p>
+    </div>
+    <div class="gl-footer-nav">
+      <div class="gl-footer-col">
+        <h3 class="gl-footer-col-title">Services</h3>
+        <ul>
+          <li><a href="services.html">Automation Services</a></li>
+          <li><a href="services.html#pricing">Pricing</a></li>
+          <li><a href="case-studies.html">Case Studies</a></li>
+        </ul>
+      </div>
+      <div class="gl-footer-col">
+        <h3 class="gl-footer-col-title">Company</h3>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="gl-footer-col">
+        <h3 class="gl-footer-col-title">Legal</h3>
+        <ul>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-of-service.html">Terms of Service</a></li>
+          <li><a href="cookie-policy.html">Cookie Policy</a></li>
+          <li><a href="security.html">Security</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="gl-footer-bottom">
+    <span class="gl-footer-copy">© <span id="gl-year">2026</span> Veyra. All rights reserved.</span>
+    <span class="gl-footer-made">Davao City, Philippines · Built with intention.</span>
+  </div>
+</footer>
+
+<style>
+.gl-footer *, .gl-footer *::before, .gl-footer *::after { box-sizing: border-box; }
+.gl-footer h3, .gl-footer p, .gl-footer ul { margin: 0; padding: 0; }
+.gl-footer ul { list-style: none; }
+.gl-footer { background: #0A0A0F; padding: 0 clamp(1.5rem, 5vw, 4rem); margin: 0; }
+.gl-footer-rule { height: 1px; background: linear-gradient(90deg, transparent, rgba(155, 111, 204, 0.3), transparent); margin-bottom: 4rem; }
+@media (max-width: 768px) { .gl-footer-rule { margin-bottom: 2rem; } }
+.gl-footer-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 260px 1fr; gap: 4rem; padding-bottom: 3rem; }
+@media (max-width: 768px) { .gl-footer-inner { grid-template-columns: 1fr; gap: 2rem; padding-bottom: 2rem; } }
+.gl-footer-logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; margin-bottom: 1.125rem; }
+.gl-footer-logo-wrap { width: 36px; height: 36px; border-radius: 8px; overflow: hidden; flex-shrink: 0; border: 1px solid rgba(155, 111, 204, 0.3); }
+.gl-footer-logo-img { width: 36px; height: 36px; display: block; object-fit: cover; }
+.gl-footer-logo-name { font-family: 'DM Sans', sans-serif; font-size: 0.9375rem; font-weight: 600; color: #F5F3FF; letter-spacing: -0.01em; }
+.gl-footer-tagline { font-family: 'DM Sans', sans-serif; font-size: 0.875rem; color: #B0A9C0; line-height: 1.7; margin-bottom: 1.5rem; }
+.gl-footer-nav { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+@media (max-width: 480px) { .gl-footer-nav { grid-template-columns: repeat(2, 1fr); } }
+.gl-footer-col-title { font-family: 'DM Sans', sans-serif; font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #F5F3FF; margin-bottom: 1.125rem; }
+.gl-footer-col ul { display: flex; flex-direction: column; gap: 0.625rem; }
+.gl-footer-col a { font-family: 'DM Sans', sans-serif; font-size: 0.875rem; color: #B0A9C0; text-decoration: none; transition: color 200ms; display: inline-flex; align-items: center; gap: 0; }
+.gl-footer-col a:hover { color: #B8B0CC; }
+.gl-footer-bottom { max-width: 1200px; margin: 0 auto; padding: 1.5rem 0 2.5rem; border-top: 1px solid rgba(155, 111, 204, 0.08); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem; font-family: 'DM Sans', sans-serif; font-size: 0.8125rem; color: #B0A9C0; }
+</style>
+<script>
+document.getElementById('gl-year').textContent = new Date().getFullYear();
+</script>
