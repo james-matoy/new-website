@@ -127,9 +127,10 @@
 .gl-toggle-thumb { width: 18px; height: 18px; background: #9B6FCC; border-radius: 50%; position: absolute; top: 2px; left: 2px; transition: transform 250ms cubic-bezier(0.34,1.56,0.64,1); }
 .gl-toggle-btn.active .gl-toggle-thumb { transform: translateX(20px); }
 
-/* GRID */
-.gl-pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; align-items: start; }
-@media (max-width: 900px) { .gl-pricing-grid { grid-template-columns: 1fr; max-width: 420px; margin: 0 auto; } }
+/* GRID — MOBILE-FIRST: single column on phones (base),
+   three columns at/above 900px. */
+.gl-pricing-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; align-items: start; max-width: 420px; margin: 0 auto; }
+@media (min-width: 900px) { .gl-pricing-grid { grid-template-columns: repeat(3, 1fr); max-width: none; margin: 0; } }
 
 /* CARDS */
 .gl-pricing-card { background: linear-gradient(145deg, #1C1828 0%, #13111A 100%); border: 1px solid rgba(155,111,204,0.18); border-radius: 20px; padding: 2rem; display: flex; flex-direction: column; gap: 1rem; position: relative; transition: all 350ms cubic-bezier(0.4,0,0.2,1); }

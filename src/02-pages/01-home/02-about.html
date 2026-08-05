@@ -178,15 +178,16 @@
   background-clip: text;
 }
 
-/* CONTENT ROW */
+/* CONTENT ROW — MOBILE-FIRST: single column on phones,
+   two columns at/above 768px (--bp-md). */
 .gl-about-content {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 1.5rem;
   align-items: start;
 }
-@media (max-width: 820px) {
-  .gl-about-content { grid-template-columns: 1fr; }
+@media (min-width: 768px) {
+  .gl-about-content { grid-template-columns: 1fr 1fr; }
 }
 
 /* ---- LEFT: ABOUT CARD ---- */
@@ -264,18 +265,23 @@
   color: #B0A9C0;
 }
 
+/* AREAS GRID — MOBILE-FIRST: single column with row-style cards
+   on phones (max-width < 480px); two columns with column-style
+   cards at/above 480px (--bp-sm). */
 .gl-areas-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 1rem;
 }
 
 .gl-area-card {
   position: relative;
   border-radius: 16px;
-  padding: 1.75rem 1.5rem;
+  /* MOBILE base: compact row layout (phone) */
+  padding: 1.375rem 1.25rem;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  align-items: center;
   gap: 1rem;
   overflow: hidden;
   cursor: default;
@@ -374,7 +380,7 @@
 
 .gl-area-card-title {
   font-family: 'DM Sans', sans-serif;
-  font-size: 0.9375rem;
+  font-size: 0.875rem; /* MOBILE base: slightly smaller */
   font-weight: 600;
   color: #B8B0CC;
   line-height: 1.4;
@@ -384,10 +390,11 @@
 }
 .gl-area-card:hover .gl-area-card-title { color: #F5F3FF; }
 
-@media (max-width: 480px) {
-  .gl-areas-grid { grid-template-columns: 1fr; }
-  .gl-area-card { padding: 1.375rem 1.25rem; flex-direction: row; align-items: center; gap: 1rem; }
-  .gl-area-card-title { font-size: 0.875rem; }
+/* 480px (--bp-sm) and up: two-column grid, column-style cards */
+@media (min-width: 480px) {
+  .gl-areas-grid { grid-template-columns: 1fr 1fr; }
+  .gl-area-card { padding: 1.75rem 1.5rem; flex-direction: column; align-items: flex-start; gap: 1rem; }
+  .gl-area-card-title { font-size: 0.9375rem; }
 }
 
 .gl-about-header,

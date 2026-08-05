@@ -399,14 +399,14 @@
 
     .gl-sec-grid {
         display: grid;
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: 1fr;
         gap: 1rem;
         margin-bottom: 2rem;
     }
 
-    @media (max-width: 600px) {
+    @media (min-width: 600px) {
         .gl-sec-grid {
-            grid-template-columns: 1fr;
+            grid-template-columns: repeat(2, 1fr);
         }
     }
 

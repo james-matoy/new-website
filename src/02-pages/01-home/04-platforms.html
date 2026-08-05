@@ -45,7 +45,7 @@
       <div class="gl-platform-card">
 
         <div class="gl-platform-mock">
-          <img src="assets/img/platform-workflow.jpg" alt="Patient intake automation workflow board" class="gl-platform-mock-img">
+          <img src="assets/img/platform-workflow.jpg" alt="Patient intake automation workflow board" class="gl-platform-mock-img" loading="lazy" decoding="async">
         </div>
 
         <div class="gl-platform-card-text">
@@ -67,7 +67,7 @@
       <div class="gl-platform-card">
 
         <div class="gl-platform-mock">
-          <img src="assets/img/platform-finance.jpg" alt="Invoice reconciliation analytics dashboard" class="gl-platform-mock-img">
+          <img src="assets/img/platform-finance.jpg" alt="Invoice reconciliation analytics dashboard" class="gl-platform-mock-img" loading="lazy" decoding="async">
         </div>
 
         <div class="gl-platform-card-text">
@@ -248,16 +248,17 @@
     background-clip: text;
   }
 
-  /* ── PLATFORM GRID ── */
+  /* ── PLATFORM GRID — MOBILE-FIRST: single column on phones,
+     two columns at/above 768px (--bp-md). ── */
   .gl-platforms-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 1.5rem;
   }
 
-  @media (max-width: 820px) {
+  @media (min-width: 768px) {
     .gl-platforms-grid {
-      grid-template-columns: 1fr;
+      grid-template-columns: 1fr 1fr;
     }
   }
 
@@ -408,16 +409,17 @@
     transform: translateX(3px);
   }
 
-  /* ── TOOL GRID ── */
+  /* ── TOOL GRID — MOBILE-FIRST: single column on phones,
+     two columns at/above 768px (--bp-md). ── */
   .gl-tools-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 1.5rem;
   }
 
-  @media (max-width: 720px) {
+  @media (min-width: 768px) {
     .gl-tools-grid {
-      grid-template-columns: 1fr;
+      grid-template-columns: 1fr 1fr;
     }
   }
 

@@ -189,14 +189,15 @@
   margin: 0;
 }
 
-/* GRID */
+/* GRID — MOBILE-FIRST: 1 col on phones (base), 2 cols at/above 560px,
+   3 cols at/above 900px. */
 .gl-features-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: 1fr;
   gap: 1.5rem;
 }
-@media (max-width: 900px) { .gl-features-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 560px) { .gl-features-grid { grid-template-columns: 1fr; } }
+@media (min-width: 560px) { .gl-features-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 900px) { .gl-features-grid { grid-template-columns: repeat(3, 1fr); } }
 
 /* CARDS — from components/cards/feature-card.html */
 .gl-feature-card {

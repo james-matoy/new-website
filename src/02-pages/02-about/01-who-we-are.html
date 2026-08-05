@@ -126,12 +126,12 @@
   max-width: 1200px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 1.1fr 1fr;
-  gap: 4rem;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
   align-items: center;
 }
-@media (max-width: 860px) {
-  .gl-who-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+@media (min-width: 860px) {
+  .gl-who-inner { grid-template-columns: 1.1fr 1fr; gap: 4rem; }
 }
 
 /* ── LEFT ── */
@@ -308,18 +308,20 @@
   line-height: 1.5;
 }
 
-/* ── STATS ROW ── */
+/* ── STATS ROW — MOBILE-FIRST: stacked on phones (base),
+   horizontal with dividers at/above 480px (--bp-sm). ── */
 .gl-who-stats {
   display: flex;
+  flex-direction: column;
   align-items: center;
+  gap: 1rem;
   background: rgba(255, 255, 255, 0.04);
   backdrop-filter: blur(24px) saturate(160%);
   -webkit-backdrop-filter: blur(24px) saturate(160%);
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-top-color: rgba(155, 111, 204, 0.3);
   border-radius: 12px;
-  padding: 1.25rem 1.5rem;
-  gap: 0;
+  padding: 1.5rem;
 }
 
 .gl-who-stat {
@@ -349,8 +351,8 @@
 }
 
 .gl-who-stat-divider {
-  width: 1px;
-  height: 36px;
+  width: 40px;
+  height: 1px;
   background: rgba(155,111,204,0.15);
   flex-shrink: 0;
 }
@@ -360,8 +362,8 @@
   to { opacity: 1; transform: translateY(0); }
 }
 
-@media (max-width: 480px) {
-  .gl-who-stats { flex-direction: column; gap: 1rem; padding: 1.5rem; }
-  .gl-who-stat-divider { width: 40px; height: 1px; }
+@media (min-width: 480px) {
+  .gl-who-stats { flex-direction: row; gap: 0; padding: 1.25rem 1.5rem; }
+  .gl-who-stat-divider { width: 1px; height: 36px; }
 }
 </style>

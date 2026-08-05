@@ -20,7 +20,7 @@
       <!-- CASE 1 -->
       <article class="gl-case-card">
         <div class="gl-case-media">
-          <img src="assets/img/case-healthcare.jpg" alt="Healthcare clinic reception with patient intake paperwork" class="gl-case-media-img">
+          <img src="assets/img/case-healthcare.jpg" alt="Healthcare clinic reception with patient intake paperwork" class="gl-case-media-img" loading="lazy" decoding="async">
         </div>
         <div class="gl-case-card-tag">Healthcare</div>
         <h2 class="gl-case-card-title">Patient Intake Automation</h2>
@@ -68,7 +68,7 @@
       <!-- CASE 2 -->
       <article class="gl-case-card">
         <div class="gl-case-media">
-          <img src="assets/img/case-finance.jpg" alt="Financial analyst reviewing invoices and payment reports" class="gl-case-media-img">
+          <img src="assets/img/case-finance.jpg" alt="Financial analyst reviewing invoices and payment reports" class="gl-case-media-img" loading="lazy" decoding="async">
         </div>
         <div class="gl-case-card-tag">Financial Services</div>
         <h2 class="gl-case-card-title">Invoice Reconciliation Pipeline</h2>
@@ -136,8 +136,8 @@
 .gl-cases-headline { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(2.5rem, 5.5vw, 4.5rem); font-weight: 700; color: #F5F3FF; line-height: 1.05; letter-spacing: -0.025em; }
 .gl-text-accent { background: linear-gradient(135deg, #B892FF 0%, #F5F3FF 60%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
 .gl-cases-subhead { font-family: 'DM Sans', sans-serif; font-size: clamp(0.9375rem, 1.8vw, 1.0625rem); color: #B8B0CC; line-height: 1.75; max-width: 640px; }
-.gl-cases-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; align-items: start; }
-@media (max-width: 820px) { .gl-cases-grid { grid-template-columns: 1fr; } }
+.gl-cases-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; align-items: start; }
+@media (min-width: 820px) { .gl-cases-grid { grid-template-columns: 1fr 1fr; } }
 .gl-case-card { background: linear-gradient(145deg, #1C1828 0%, #13111A 100%); border: 1px solid rgba(155,111,204,0.18); border-radius: 16px; padding: 2rem; display: flex; flex-direction: column; gap: 1rem; position: relative; overflow: hidden; }
 .gl-case-media { margin: -2rem -2rem 1.25rem; aspect-ratio: 16/9; overflow: hidden; position: relative; background: #0D0B14; }
 .gl-case-media::after { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(83,46,111,0.55) 0%, rgba(30,15,48,0.35) 100%); pointer-events: none; transition: opacity 350ms cubic-bezier(0.4,0,0.2,1); }

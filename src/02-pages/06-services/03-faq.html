@@ -137,12 +137,12 @@
 .gl-faq-inner {
   max-width: 800px; margin: 0 auto;
   display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: 4rem;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
   align-items: start;
 }
-@media (max-width: 768px) {
-  .gl-faq-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+@media (min-width: 768px) {
+  .gl-faq-inner { grid-template-columns: 1fr 2fr; gap: 4rem; }
 }
 
 /* HEADER */

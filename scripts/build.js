@@ -10,6 +10,7 @@ const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
 const SRC = path.join(ROOT, 'src');
+const TOKENS = path.join(SRC, '00-tokens.css');
 const SCRIPTS = path.join(ROOT, 'scripts');
 const SECTIONS = path.join(SCRIPTS, 'sections');
 const ASSETS_SRC = path.join(ROOT, 'assets');
@@ -118,7 +119,9 @@ function assemble(navbar, footer, cssBlocks, bodyHtml, title, description) {
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- Non-blocking font load: fonts don't delay first paint on mobile -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"></noscript>
   <style>
 ${cssBlocks}
   </style>
@@ -154,7 +157,8 @@ function buildPage(filename, title, description, fragments, homeHref, assetsPref
     }
   }
 
-  const css = [navCss, ...cssParts, footCss].filter(Boolean).join('\n');
+  const tokensCss = fs.existsSync(TOKENS) ? read(TOKENS) : '';
+  const css = [tokensCss, navCss, ...cssParts, footCss].filter(Boolean).join('\n');
   const doc = assemble(navbar, footer, css, bodyParts.join('\n\n'), title, description);
   const outPath = path.join(OUT, filename);
   fs.writeFileSync(outPath, doc, 'utf-8');

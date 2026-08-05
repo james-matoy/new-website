@@ -309,25 +309,30 @@
         background: linear-gradient(90deg, transparent, rgba(155, 111, 204, 0.25) 30%, rgba(155, 111, 204, 0.25) 70%, transparent);
     }
 
-    /* ── STATS ROW ── */
+    /* ── STATS ROW — MOBILE-FIRST: single column on phones (base),
+       three columns with vertical dividers at/above 720px. ── */
     .gl-stats-row {
         display: grid;
-        grid-template-columns: 1fr 1px 1fr 1px 1fr;
-        gap: 0;
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
         align-items: start;
         opacity: 0;
         transform: translateY(24px);
         animation: gl-br-up 0.6s cubic-bezier(0.4, 0, 0.2, 1) 0.3s forwards;
     }
 
-    @media (max-width: 720px) {
+    .gl-stat-divider {
+        display: none;
+    }
+
+    @media (min-width: 720px) {
         .gl-stats-row {
-            grid-template-columns: 1fr;
-            gap: 2.5rem;
+            grid-template-columns: 1fr 1px 1fr 1px 1fr;
+            gap: 0;
         }
 
         .gl-stat-divider {
-            display: none;
+            display: block;
         }
     }
 
@@ -396,7 +401,8 @@
 
 <script>
     (function () {
-        /* Animate stat counters when section enters viewport */
+        /* Animate stat counters when section enters viewport.
+           Uses IntersectionObserver — no scroll listener, no forced reflow. */
         function animateCounter(el) {
             var target = parseInt(el.getAttribute('data-target'), 10);
             var suffix = el.getAttribute('data-suffix') || '';
@@ -416,20 +422,25 @@
         var counters = document.querySelectorAll('.gl-stat-value');
         var triggered = false;
 
-        function checkVisible() {
-            if (triggered) return;
-            var row = document.querySelector('.gl-stats-row');
-            if (!row) return;
-            var rect = row.getBoundingClientRect();
-            if (rect.top < window.innerHeight * 0.88) {
-                triggered = true;
-                counters.forEach(function (el) { animateCounter(el); });
-                window.removeEventListener('scroll', checkVisible, { passive: true });
-            }
-        }
+        if ('IntersectionObserver' in window) {
+            var observer = new IntersectionObserver(function (entries) {
+                if (triggered) return;
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        triggered = true;
+                        counters.forEach(function (el) { animateCounter(el); });
+                        observer.disconnect();
+                    }
+                });
+            }, { rootMargin: '0px 0px 12% 0px' });
 
-        window.addEventListener('scroll', checkVisible, { passive: true });
-        checkVisible(); /* run on load in case already visible */
+            var row = document.querySelector('.gl-stats-row');
+            if (row) observer.observe(row);
+        } else {
+            /* Fallback for older browsers — runs once on load, no scroll listener */
+            triggered = true;
+            counters.forEach(function (el) { animateCounter(el); });
+        }
     })();
 
 </script>

@@ -51,17 +51,21 @@
 .gl-footer h3, .gl-footer p, .gl-footer ul { margin: 0; padding: 0; }
 .gl-footer ul { list-style: none; }
 .gl-footer { background: #0A0A0F; padding: 0 clamp(1.5rem, 5vw, 4rem); margin: 0; }
-.gl-footer-rule { height: 1px; background: linear-gradient(90deg, transparent, rgba(155, 111, 204, 0.3), transparent); margin-bottom: 4rem; }
-@media (max-width: 768px) { .gl-footer-rule { margin-bottom: 2rem; } }
-.gl-footer-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 260px 1fr; gap: 4rem; padding-bottom: 3rem; }
-@media (max-width: 768px) { .gl-footer-inner { grid-template-columns: 1fr; gap: 2rem; padding-bottom: 2rem; } }
+/* FOOTER — MOBILE-FIRST: base = stacked brand + 2-col nav (phones).
+   Desktop: brand + nav side-by-side at/above 768px; 3-col nav at/above 480px. */
+.gl-footer-rule { height: 1px; background: linear-gradient(90deg, transparent, rgba(155, 111, 204, 0.3), transparent); margin-bottom: 2rem; }
+.gl-footer-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr; gap: 2rem; padding-bottom: 2rem; }
 .gl-footer-logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; margin-bottom: 1.125rem; }
 .gl-footer-logo-wrap { width: 36px; height: 36px; border-radius: 8px; overflow: hidden; flex-shrink: 0; border: 1px solid rgba(155, 111, 204, 0.3); }
 .gl-footer-logo-img { width: 36px; height: 36px; display: block; object-fit: cover; }
 .gl-footer-logo-name { font-family: 'DM Sans', sans-serif; font-size: 0.9375rem; font-weight: 600; color: #F5F3FF; letter-spacing: -0.01em; }
 .gl-footer-tagline { font-family: 'DM Sans', sans-serif; font-size: 0.875rem; color: #B0A9C0; line-height: 1.7; margin-bottom: 1.5rem; }
-.gl-footer-nav { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
-@media (max-width: 480px) { .gl-footer-nav { grid-template-columns: repeat(2, 1fr); } }
+.gl-footer-nav { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; }
+@media (min-width: 480px) { .gl-footer-nav { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 768px) {
+  .gl-footer-rule { margin-bottom: 4rem; }
+  .gl-footer-inner { grid-template-columns: 260px 1fr; gap: 4rem; padding-bottom: 3rem; }
+}
 .gl-footer-col-title { font-family: 'DM Sans', sans-serif; font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #F5F3FF; margin-bottom: 1.125rem; }
 .gl-footer-col ul { display: flex; flex-direction: column; gap: 0.625rem; }
 .gl-footer-col a { font-family: 'DM Sans', sans-serif; font-size: 0.875rem; color: #B0A9C0; text-decoration: none; transition: color 200ms; display: inline-flex; align-items: center; gap: 0; }

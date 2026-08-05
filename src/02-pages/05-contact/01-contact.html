@@ -81,8 +81,8 @@
 .gl-contact-headline { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(2.5rem, 5.5vw, 4.5rem); font-weight: 700; color: #F5F3FF; line-height: 1.05; letter-spacing: -0.025em; }
 .gl-text-accent { background: linear-gradient(135deg, #B892FF 0%, #F5F3FF 60%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
 .gl-contact-subhead { font-family: 'DM Sans', sans-serif; font-size: clamp(0.9375rem, 1.8vw, 1.0625rem); color: #B8B0CC; line-height: 1.75; max-width: 640px; }
-.gl-contact-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
-@media (max-width: 820px) { .gl-contact-grid { grid-template-columns: 1fr; max-width: 480px; margin: 0 auto; } }
+.gl-contact-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; max-width: 480px; margin: 0 auto; }
+@media (min-width: 820px) { .gl-contact-grid { grid-template-columns: repeat(3, 1fr); max-width: none; margin: 0; } }
 .gl-contact-card { background: linear-gradient(145deg, #1C1828 0%, #13111A 100%); border: 1px solid rgba(155,111,204,0.18); border-radius: 16px; padding: 2rem; display: flex; flex-direction: column; gap: 0.875rem; position: relative; overflow: hidden; transition: all 350ms cubic-bezier(0.4,0,0.2,1); }
 .gl-contact-card:hover { border-color: rgba(155,111,204,0.38); transform: translateY(-4px); box-shadow: 0 16px 48px rgba(0,0,0,0.5), 0 0 24px rgba(83,46,111,0.18); }
 .gl-contact-card-icon { width: 48px; height: 48px; background: rgba(83,46,111,0.25); border: 1px solid rgba(155,111,204,0.25); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 0.375rem; }

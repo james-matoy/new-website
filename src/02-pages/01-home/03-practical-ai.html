@@ -194,14 +194,15 @@
   font-weight: 600;
 }
 
-/* GRID */
+/* GRID — MOBILE-FIRST: single column on phones,
+   two columns at/above 768px (--bp-md). */
 .gl-practical-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 1.25rem;
 }
-@media (max-width: 720px) {
-  .gl-practical-grid { grid-template-columns: 1fr; }
+@media (min-width: 768px) {
+  .gl-practical-grid { grid-template-columns: 1fr 1fr; }
 }
 
 /* CARDS — light surface on dark/purple bg, echoing the original cream-on-blue */

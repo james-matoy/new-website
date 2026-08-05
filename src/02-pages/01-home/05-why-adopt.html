@@ -183,7 +183,7 @@
       </div>
 
       <div class="gl-vision-visual">
-        <img src="assets/img/vision-infrastructure.jpg" alt="Data center infrastructure for compliant AI operations" class="gl-vision-visual-mock">
+        <img src="assets/img/vision-infrastructure.jpg" alt="Data center infrastructure for compliant AI operations" class="gl-vision-visual-mock" loading="lazy" decoding="async">
         <div class="gl-vision-visual-overlay" aria-hidden="true"></div>
       </div>
 
@@ -276,23 +276,21 @@
 /* ════════════════════════════════
     BLOCK 1 — BENEFITS GRID
     ════════════════════════════════ */
+/* BENEFITS GRID — MOBILE-FIRST: 1 col on phones (base), 2 cols at/above
+   560px, 3 cols at/above 900px. The desktop "offset" placement of cards
+   4 & 5 is expressed with min-width — no !important override needed. */
 .gl-benefits-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: 1fr;
   gap: 1.25rem;
 }
-@media (max-width: 900px) { .gl-benefits-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 560px) { .gl-benefits-grid { grid-template-columns: 1fr; } }
+@media (min-width: 560px)  { .gl-benefits-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 900px)  { .gl-benefits-grid { grid-template-columns: repeat(3, 1fr); } }
 
-/* Last 2 cards centered in their own row */
-.gl-benefit-card--offset:nth-child(4) { grid-column: 1; }
-.gl-benefit-card--offset:nth-child(5) { grid-column: 2; }
-@media (max-width: 900px) {
+/* Last 2 cards centered in their own row (tablet & desktop) */
+@media (min-width: 560px) {
   .gl-benefit-card--offset:nth-child(4) { grid-column: 1; }
   .gl-benefit-card--offset:nth-child(5) { grid-column: 2; }
-}
-@media (max-width: 560px) {
-  .gl-benefit-card--offset { grid-column: 1 !important; }
 }
 
 /* BENEFIT CARD */
@@ -349,11 +347,13 @@
 }
 
 /* ── BLOCK 2 ── */
+/* MODEL LAYOUT — MOBILE-FIRST: single column on phones,
+   two columns at/above 820px. */
 .gl-model-layout {
-  display: grid; grid-template-columns: 1fr 1fr;
+  display: grid; grid-template-columns: 1fr;
   gap: 2rem; align-items: start;
 }
-@media (max-width: 820px) { .gl-model-layout { grid-template-columns: 1fr; } }
+@media (min-width: 820px) { .gl-model-layout { grid-template-columns: 1fr 1fr; } }
 
 .gl-model-intro {
   font-family: 'DM Sans', sans-serif;
@@ -477,13 +477,15 @@
 /* ════════════════════════════════
     BLOCK 3 — VISION
     ════════════════════════════════ */
+/* VISION BLOCK — MOBILE-FIRST: single column on phones,
+   two columns at/above 900px. */
 .gl-vision-block {
   display: grid !important;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 3rem;
   align-items: center;
 }
-@media (max-width: 900px) { .gl-vision-block { grid-template-columns: 1fr; } }
+@media (min-width: 900px) { .gl-vision-block { grid-template-columns: 1fr 1fr; } }
 
 /* TEXT */
 .gl-vision-text {

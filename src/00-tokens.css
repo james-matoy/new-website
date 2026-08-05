@@ -114,4 +114,38 @@
 
   --section-padding-y: clamp(4rem, 8vw, 8rem);
   --section-padding-x: clamp(1.5rem, 5vw, 4rem);
+
+  /* --- BREAKPOINTS (MOBILE-FIRST) ---
+     Single source of truth for the site's breakpoints.
+
+     IMPORTANT: CSS custom properties cannot be used inside
+     @media conditions (var() is not supported there). Media
+     queries must therefore use these literal values:
+
+       @media (min-width: 480px)  { ... }   (= --bp-sm)
+       @media (min-width: 768px)  { ... }   (= --bp-md)
+       @media (min-width: 1024px) { ... }   (= --bp-lg)
+       @media (min-width: 1280px) { ... }   (= --bp-xl)
+
+     The variables below exist for documentation, JS (matchMedia),
+     and clamp()/container usage. Design rule: ALWAYS mobile-first.
+     Base styles (no query) target small screens; each query ADDS
+     layout for larger screens. Never use max-width overrides.
+  */
+  --bp-sm: 480px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1280px;
+
+  /* --- MOTION & PERFORMANCE --- */
+  --motion-reduce:          no-preference; /* set to 'reduce' via JS when user prefers it */
+  --orb-blur-mobile:        40px;
+  --orb-blur-desktop:       80px;
+  --video-min-width:        768px;  /* hero background video only loads at/above this */
 }
+
+/* ── BELOW-FOLD RENDER SKIP ──
+   NOTE: content-visibility was tried but the single intrinsic-size fallback
+   (800px) doesn't match the tall stacked mobile sections, which caused a
+   Cumulative Layout Shift increase. Removed — the hero video deferral,
+   non-blocking fonts, and lazy images already deliver the mobile gains. */
